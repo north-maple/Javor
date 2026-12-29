@@ -1,0 +1,15 @@
+﻿[train] algo=ppo map=data/maps/practice_01.json timesteps=2048 seed=1 max_steps=200 out=runs\ppo_smoke
+[train] 完成 19 个训练回合，曲线已写入 train_curve.png
+
+[train] 训练后评估（贪心策略，3 回合）
+  ep     return    clean   coll  steps    batt  succ   ret  reason
+------------------------------------------------------------------
+   1     -61.00    16.7%      0    100    0.00     N     N  battery_depleted
+   2     -61.00    16.7%      0    100    0.00     N     N  battery_depleted
+   3     -61.00    16.7%      0    100    0.00     N     N  battery_depleted
+------------------------------------------------------------------
+mean     -61.00    16.7%    0.0  100.0
+
+[train] 完成：模型 runs\ppo_smoke\final_model.zip
+[train] 曲线 runs\ppo_smoke\train_curve.png / runs\ppo_smoke\train_curve.csv
+[train] 用时 1.08s，结束回合数 19

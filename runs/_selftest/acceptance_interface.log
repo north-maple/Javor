@@ -1,0 +1,5 @@
+random class=RandomPolicy           action=4 type=int
+rule   class=RulePolicy             action=1 type=int
+dqn    class=RLPolicy               action=1 type=int
+ppo    class=RLPolicy               action=1 type=int
+ALL FOUR POLICIES OK

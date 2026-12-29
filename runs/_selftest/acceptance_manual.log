@@ -1,0 +1,8 @@
+### manual demo-script headless
+[提示] manual + --demo-script：按脚本执行手动动作。
+[headless] map=practice_02 policy=manual seed=0 steps=22 return=-9.10 cleaned=20.0% collisions=8 battery=98.0 dust_left=4 success=False
+{"map": "practice_02", "policy": "manual", "seed": 0, "steps": 22, "episode_return": -9.1, "cleaned": 1, "total_dust": 5, "cleaned_ratio": 0.2, "collisions": 8, "battery_left": 98.0, "dust_left": 4, "need_return": false, "returned": false, "done": false, "success": false}
+  terminated=False truncated=False reason=''
+[GIF] 已保存 runs/_selftest/manual_demo.gif（23 帧，丢弃 0 帧）
+[PNG] 已保存 runs/_selftest/manual_demo.png
+EXIT=0

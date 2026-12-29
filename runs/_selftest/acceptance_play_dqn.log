@@ -1,0 +1,5 @@
+### 3 play headless dqn hidden_05
+[headless] map=hidden_05 policy=dqn seed=0 steps=100 return=+113.00 cleaned=93.3% collisions=1 battery=0.0 dust_left=1 success=False
+{"map": "hidden_05", "policy": "dqn", "seed": 0, "steps": 100, "episode_return": 113.0, "cleaned": 14, "total_dust": 15, "cleaned_ratio": 0.9333, "collisions": 1, "battery_left": 0.0, "dust_left": 1, "need_return": true, "returned": false, "done": true, "success": false}
+  terminated=True truncated=False reason='battery_depleted'
+EXIT=0

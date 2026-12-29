@@ -1,0 +1,6 @@
+episode,episode_return,cleaned_ratio,collisions,steps,battery_left,success,returned,terminated_reason
+1,15.0,0.3077,0,100,0.0,False,False,battery_depleted
+2,93.5,0.6667,0,400,25.0,False,False,max_steps
+3,49.0,0.875,0,400,15.0,False,False,max_steps
+4,40.0,0.6,0,400,5.0,False,False,max_steps
+5,131.65,1.0,0,167,4.0,True,False,all_cleaned

@@ -1,0 +1,4 @@
+﻿dqn  runs/dqn/model.zip               return=   14.00 cleaned= 50.0% steps=320 collisions= 0 reason=max_steps
+ppo  runs/ppo/model.zip               return=   34.00 cleaned= 83.3% steps=320 collisions= 0 reason=max_steps
+dqn  runs/dqn_practice/model.zip      return=   67.35 cleaned=100.0% steps= 53 collisions= 0 reason=all_cleaned
+DELIVERABLES OK

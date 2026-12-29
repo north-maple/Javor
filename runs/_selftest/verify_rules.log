@@ -1,0 +1,24 @@
+C:\Users\我超耐磨d\Desktop\实验室课题\runs\_selftest\verify_rules.py:3: SyntaxWarning: invalid escape sequence '\S'
+  运行：SDL_VIDEODRIVER=dummy PYTHONPATH=. .venv\Scripts\python.exe runs/_selftest/verify_rules.py
+[PASS] 观察/动作空间与 info 字段: obs (132,) float32，action_space Discrete(5)，info 字段齐全(19)
+[PASS] 撞墙惩罚与不移动: 撞墙：位置不变 (1, 1)，collisions=1，reward=-2.05，battery=99
+[PASS] 移动耗电: 移动耗电：robot->(2,1)，reward=-0.05，battery=99
+[PASS] 清扫灰尘正回报: 清扫：dust_left 2->1，reward=9.95
+[PASS] 无效清扫惩罚: 无效清扫：reward=-0.55（step+clean_empty），cleaned=0
+[PASS] 非法动作惩罚: 非法动作 9：reward=-1.00，电量不变，steps=1
+[PASS] 全清终止与成功标记: 全清终止：success=True，reason=all_cleaned，reward=29.95
+[PASS] 电量耗尽终止: 电量耗尽：reason=battery_depleted，reward=-20.05
+[PASS] 最大步数截断: 步数上限：truncated=True，reason=max_steps，steps=3
+[PASS] 低电量返航标记: 低电量返航：battery=34.5 -> need_return=True（阈值 0.35）
+[PASS] 返航充电与提前终止: 返航充电：到达充电座并充满 -> returned=True，reward=9.95
+[PASS] 充电速率: 充电速率：站充电座每步 +5（清扫 -1 后净 +4，50->54）
+[PASS] 动态障碍移动: 动态障碍：[(2, 1), (15, 9), (9, 5)] -> [(3, 1), (14, 9), (9, 5)]（每步移动/掉头）
+[PASS] 同 seed 轨迹确定性: 确定性：seed=7 两次完整轨迹逐位一致（7 步观测、障碍位置、累计回报 -3.30）
+[PASS] 随机地图确定性: 随机地图：seed=2024 两次一致（12x10，灰尘 8 格），seed=2025 不同
+[PASS] 地图校验规则: 地图校验：重复 R / 外圈非墙 / 缺灰尘 均报错
+[PASS] rgb_array 渲染: 渲染：rgb_array 帧 (620, 980, 3) dtype=uint8（>= 窗口最小尺寸 (900, 620)）
+[PASS] 策略注册表接口: 策略接口：make_policy/ reset / act 正常，random->clean，rule->down
+[PASS] 观察通道编码: 观察编码：5x5x5 局部视野 + 7 标量，边界/墙体标志正确
+[PASS] 奖励配置: 奖励表：step=-0.05 dust=10.0 collision=-2.0 clean_empty=-0.5 all_cleaned=20.0 battery_depleted=-20.0 low_battery_return=10.0
+
+汇总：20/20 项通过

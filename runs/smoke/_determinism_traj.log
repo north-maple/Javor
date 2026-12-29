@@ -1,0 +1,8 @@
+﻿=== RandomMapEnv determinism check ===
+[1] implicit first reset(seed=0) same map: True name= random_12x11_d0.12_o2_s0
+    size= (12, 11) charger= (7, 5) obstacles= [(10, 5), (7, 9)]
+[2] seed=0 same actions 40 steps obstacle trajectory identical: True (steps= 40 , obstacle moved= True )
+    init [(10, 3), (7, 9)]  last [(10, 3), (8, 9)]
+[3] seed=5 two resets: map1 random_13x10_d0.13_o2_s5 map2 random_12x12_d0.08_o3_s1440510675 second maps equal= True randomized= True
+[4] seed=11 two rollouts trajectory identical: True (steps= 40 )
+ALL PASS

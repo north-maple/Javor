@@ -1,0 +1,337 @@
+评测配置：地图 4 张 [practice_01, practice_02, practice_03, selfgen_01]，策略 [random, rule, dqn, ppo]，种子 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19，输出 runs/eval
+RL 模型：dqn=C:\Users\我超耐磨d\Desktop\实验室课题\runs\dqn\final_model.zip, ppo=C:\Users\我超耐磨d\Desktop\实验室课题\runs\ppo\final_model.zip
+[1/320] random practice_01    seed=0   return=   -60.75 steps=105  clean= 16.7% success=N
+[2/320] random practice_01    seed=1   return=   -71.50 steps=100  clean=  0.0% success=N
+[3/320] random practice_01    seed=2   return=   -60.75 steps=115  clean= 16.7% success=N
+[4/320] random practice_01    seed=3   return=   -31.00 steps=100  clean= 50.0% success=N
+[5/320] random practice_01    seed=4   return=   -58.50 steps=100  clean= 16.7% success=N
+[6/320] random practice_01    seed=5   return=   -35.00 steps=100  clean= 33.3% success=N
+[7/320] random practice_01    seed=6   return=   -59.00 steps=100  clean= 16.7% success=N
+[8/320] random practice_01    seed=7   return=   -68.00 steps=100  clean=  0.0% success=N
+[9/320] random practice_01    seed=8   return=   -40.00 steps=100  clean= 33.3% success=N
+[10/320] random practice_01    seed=9   return=   -76.00 steps=110  clean=  0.0% success=N
+[11/320] random practice_01    seed=10  return=   -59.50 steps=100  clean= 16.7% success=N
+[12/320] random practice_01    seed=11  return=   -53.50 steps=100  clean= 16.7% success=N
+[13/320] random practice_01    seed=12  return=   -61.75 steps=105  clean=  0.0% success=N
+[14/320] random practice_01    seed=13  return=   -41.00 steps=100  clean= 16.7% success=N
+[15/320] random practice_01    seed=14  return=   -89.50 steps=100  clean=  0.0% success=N
+[16/320] random practice_01    seed=15  return=   -33.00 steps=100  clean= 33.3% success=N
+[17/320] random practice_01    seed=16  return=   -69.00 steps=100  clean= 16.7% success=N
+[18/320] random practice_01    seed=17  return=   -58.50 steps=100  clean= 16.7% success=N
+[19/320] random practice_01    seed=18  return=   -88.00 steps=100  clean=  0.0% success=N
+[20/320] random practice_01    seed=19  return=   -83.00 steps=100  clean=  0.0% success=N
+[21/320] random practice_02    seed=0   return=  -153.50 steps=120  clean=  0.0% success=N
+[22/320] random practice_02    seed=1   return=  -113.00 steps=120  clean= 20.0% success=N
+[23/320] random practice_02    seed=2   return=  -135.50 steps=120  clean=  0.0% success=N
+[24/320] random practice_02    seed=3   return=  -129.00 steps=120  clean=  0.0% success=N
+[25/320] random practice_02    seed=4   return=  -118.00 steps=120  clean= 20.0% success=N
+[26/320] random practice_02    seed=5   return=  -134.00 steps=120  clean=  0.0% success=N
+[27/320] random practice_02    seed=6   return=  -112.50 steps=120  clean= 20.0% success=N
+[28/320] random practice_02    seed=7   return=  -126.00 steps=120  clean=  0.0% success=N
+[29/320] random practice_02    seed=8   return=  -108.50 steps=120  clean=  0.0% success=N
+[30/320] random practice_02    seed=9   return=  -118.00 steps=120  clean= 20.0% success=N
+[31/320] random practice_02    seed=10  return=  -134.00 steps=120  clean=  0.0% success=N
+[32/320] random practice_02    seed=11  return=  -115.00 steps=120  clean=  0.0% success=N
+[33/320] random practice_02    seed=12  return=  -123.50 steps=120  clean=  0.0% success=N
+[34/320] random practice_02    seed=13  return=  -134.00 steps=120  clean=  0.0% success=N
+[35/320] random practice_02    seed=14  return=  -135.00 steps=120  clean=  0.0% success=N
+[36/320] random practice_02    seed=15  return=  -126.00 steps=120  clean=  0.0% success=N
+[37/320] random practice_02    seed=16  return=  -142.00 steps=120  clean=  0.0% success=N
+[38/320] random practice_02    seed=17  return=  -136.50 steps=120  clean=  0.0% success=N
+[39/320] random practice_02    seed=18  return=  -147.50 steps=120  clean=  0.0% success=N
+[40/320] random practice_02    seed=19  return=   -91.00 steps=120  clean= 40.0% success=N
+[41/320] random practice_03    seed=0   return=   -91.00 steps=90   clean= 20.0% success=N
+[42/320] random practice_03    seed=1   return=  -100.00 steps=90   clean=  0.0% success=N
+[43/320] random practice_03    seed=2   return=  -108.50 steps=90   clean=  0.0% success=N
+[44/320] random practice_03    seed=3   return=   -84.00 steps=90   clean= 20.0% success=N
+[45/320] random practice_03    seed=4   return=   -92.00 steps=90   clean=  0.0% success=N
+[46/320] random practice_03    seed=5   return=   -98.00 steps=90   clean= 20.0% success=N
+[47/320] random practice_03    seed=6   return=   -88.00 steps=90   clean= 20.0% success=N
+[48/320] random practice_03    seed=7   return=   -90.50 steps=90   clean= 20.0% success=N
+[49/320] random practice_03    seed=8   return=  -128.00 steps=90   clean=  0.0% success=N
+[50/320] random practice_03    seed=9   return=  -117.50 steps=90   clean=  0.0% success=N
+[51/320] random practice_03    seed=10  return=   -93.50 steps=90   clean=  0.0% success=N
+[52/320] random practice_03    seed=11  return=  -104.50 steps=90   clean=  0.0% success=N
+[53/320] random practice_03    seed=12  return=   -97.00 steps=90   clean=  0.0% success=N
+[54/320] random practice_03    seed=13  return=  -101.50 steps=90   clean=  0.0% success=N
+[55/320] random practice_03    seed=14  return=  -124.00 steps=90   clean=  0.0% success=N
+[56/320] random practice_03    seed=15  return=   -67.00 steps=90   clean= 40.0% success=N
+[57/320] random practice_03    seed=16  return=  -103.00 steps=90   clean= 20.0% success=N
+[58/320] random practice_03    seed=17  return=  -109.50 steps=90   clean=  0.0% success=N
+[59/320] random practice_03    seed=18  return=  -129.00 steps=90   clean=  0.0% success=N
+[60/320] random practice_03    seed=19  return=  -109.00 steps=90   clean=  0.0% success=N
+[61/320] random selfgen_01     seed=0   return=   -39.00 steps=100  clean= 30.8% success=N
+[62/320] random selfgen_01     seed=1   return=   -59.00 steps=100  clean=  7.7% success=N
+[63/320] random selfgen_01     seed=2   return=   -75.00 steps=100  clean=  0.0% success=N
+[64/320] random selfgen_01     seed=3   return=   -65.75 steps=115  clean=  7.7% success=N
+[65/320] random selfgen_01     seed=4   return=   -66.50 steps=100  clean=  7.7% success=N
+[66/320] random selfgen_01     seed=5   return=   -41.50 steps=100  clean=  7.7% success=N
+[67/320] random selfgen_01     seed=6   return=   -87.50 steps=100  clean=  0.0% success=N
+[68/320] random selfgen_01     seed=7   return=   -65.70 steps=124  clean=  7.7% success=N
+[69/320] random selfgen_01     seed=8   return=   -70.75 steps=105  clean=  7.7% success=N
+[70/320] random selfgen_01     seed=9   return=   -45.00 steps=100  clean= 23.1% success=N
+[71/320] random selfgen_01     seed=10  return=   -44.50 steps=110  clean= 15.4% success=N
+[72/320] random selfgen_01     seed=11  return=   -82.00 steps=100  clean=  0.0% success=N
+[73/320] random selfgen_01     seed=12  return=   -55.00 steps=100  clean= 15.4% success=N
+[74/320] random selfgen_01     seed=13  return=   -57.00 steps=100  clean=  7.7% success=N
+[75/320] random selfgen_01     seed=14  return=   -23.00 steps=100  clean= 38.5% success=N
+[76/320] random selfgen_01     seed=15  return=   -76.85 steps=107  clean=  7.7% success=N
+[77/320] random selfgen_01     seed=16  return=   -71.00 steps=100  clean=  7.7% success=N
+[78/320] random selfgen_01     seed=17  return=   -70.50 steps=100  clean=  7.7% success=N
+[79/320] random selfgen_01     seed=18  return=   -37.50 steps=120  clean= 30.8% success=N
+[80/320] random selfgen_01     seed=19  return=   -95.00 steps=100  clean=  0.0% success=N
+[81/320] rule   practice_01    seed=0   return=    78.35 steps=33   clean=100.0% success=Y
+[82/320] rule   practice_01    seed=1   return=    78.35 steps=33   clean=100.0% success=Y
+[83/320] rule   practice_01    seed=2   return=    78.35 steps=33   clean=100.0% success=Y
+[84/320] rule   practice_01    seed=3   return=    78.35 steps=33   clean=100.0% success=Y
+[85/320] rule   practice_01    seed=4   return=    78.35 steps=33   clean=100.0% success=Y
+[86/320] rule   practice_01    seed=5   return=    78.35 steps=33   clean=100.0% success=Y
+[87/320] rule   practice_01    seed=6   return=    78.35 steps=33   clean=100.0% success=Y
+[88/320] rule   practice_01    seed=7   return=    78.35 steps=33   clean=100.0% success=Y
+[89/320] rule   practice_01    seed=8   return=    78.35 steps=33   clean=100.0% success=Y
+[90/320] rule   practice_01    seed=9   return=    78.35 steps=33   clean=100.0% success=Y
+[91/320] rule   practice_01    seed=10  return=    78.35 steps=33   clean=100.0% success=Y
+[92/320] rule   practice_01    seed=11  return=    78.35 steps=33   clean=100.0% success=Y
+[93/320] rule   practice_01    seed=12  return=    78.35 steps=33   clean=100.0% success=Y
+[94/320] rule   practice_01    seed=13  return=    78.35 steps=33   clean=100.0% success=Y
+[95/320] rule   practice_01    seed=14  return=    78.35 steps=33   clean=100.0% success=Y
+[96/320] rule   practice_01    seed=15  return=    78.35 steps=33   clean=100.0% success=Y
+[97/320] rule   practice_01    seed=16  return=    78.35 steps=33   clean=100.0% success=Y
+[98/320] rule   practice_01    seed=17  return=    78.35 steps=33   clean=100.0% success=Y
+[99/320] rule   practice_01    seed=18  return=    78.35 steps=33   clean=100.0% success=Y
+[100/320] rule   practice_01    seed=19  return=    78.35 steps=33   clean=100.0% success=Y
+[101/320] rule   practice_02    seed=0   return=    67.45 steps=51   clean=100.0% success=Y
+[102/320] rule   practice_02    seed=1   return=    67.25 steps=55   clean=100.0% success=Y
+[103/320] rule   practice_02    seed=2   return=    67.45 steps=51   clean=100.0% success=Y
+[104/320] rule   practice_02    seed=3   return=    67.45 steps=51   clean=100.0% success=Y
+[105/320] rule   practice_02    seed=4   return=    67.45 steps=51   clean=100.0% success=Y
+[106/320] rule   practice_02    seed=5   return=    67.45 steps=51   clean=100.0% success=Y
+[107/320] rule   practice_02    seed=6   return=    67.45 steps=51   clean=100.0% success=Y
+[108/320] rule   practice_02    seed=7   return=    67.45 steps=51   clean=100.0% success=Y
+[109/320] rule   practice_02    seed=8   return=    67.45 steps=51   clean=100.0% success=Y
+[110/320] rule   practice_02    seed=9   return=    65.00 steps=60   clean=100.0% success=Y
+[111/320] rule   practice_02    seed=10  return=    67.45 steps=51   clean=100.0% success=Y
+[112/320] rule   practice_02    seed=11  return=    67.35 steps=53   clean=100.0% success=Y
+[113/320] rule   practice_02    seed=12  return=    67.45 steps=51   clean=100.0% success=Y
+[114/320] rule   practice_02    seed=13  return=    67.45 steps=51   clean=100.0% success=Y
+[115/320] rule   practice_02    seed=14  return=    67.45 steps=51   clean=100.0% success=Y
+[116/320] rule   practice_02    seed=15  return=    67.45 steps=51   clean=100.0% success=Y
+[117/320] rule   practice_02    seed=16  return=    67.45 steps=51   clean=100.0% success=Y
+[118/320] rule   practice_02    seed=17  return=    67.45 steps=51   clean=100.0% success=Y
+[119/320] rule   practice_02    seed=18  return=    67.45 steps=51   clean=100.0% success=Y
+[120/320] rule   practice_02    seed=19  return=    67.45 steps=51   clean=100.0% success=Y
+[121/320] rule   practice_03    seed=0   return=    68.50 steps=30   clean=100.0% success=Y
+[122/320] rule   practice_03    seed=1   return=    68.50 steps=30   clean=100.0% success=Y
+[123/320] rule   practice_03    seed=2   return=    68.50 steps=30   clean=100.0% success=Y
+[124/320] rule   practice_03    seed=3   return=    68.50 steps=30   clean=100.0% success=Y
+[125/320] rule   practice_03    seed=4   return=    68.50 steps=30   clean=100.0% success=Y
+[126/320] rule   practice_03    seed=5   return=    68.50 steps=30   clean=100.0% success=Y
+[127/320] rule   practice_03    seed=6   return=    68.50 steps=30   clean=100.0% success=Y
+[128/320] rule   practice_03    seed=7   return=    68.30 steps=34   clean=100.0% success=Y
+[129/320] rule   practice_03    seed=8   return=    68.50 steps=30   clean=100.0% success=Y
+[130/320] rule   practice_03    seed=9   return=    68.00 steps=40   clean=100.0% success=Y
+[131/320] rule   practice_03    seed=10  return=    68.50 steps=30   clean=100.0% success=Y
+[132/320] rule   practice_03    seed=11  return=    68.30 steps=34   clean=100.0% success=Y
+[133/320] rule   practice_03    seed=12  return=    68.20 steps=36   clean=100.0% success=Y
+[134/320] rule   practice_03    seed=13  return=    68.10 steps=38   clean=100.0% success=Y
+[135/320] rule   practice_03    seed=14  return=    67.00 steps=60   clean=100.0% success=Y
+[136/320] rule   practice_03    seed=15  return=    68.30 steps=34   clean=100.0% success=Y
+[137/320] rule   practice_03    seed=16  return=    68.50 steps=30   clean=100.0% success=Y
+[138/320] rule   practice_03    seed=17  return=    37.75 steps=85   clean= 80.0% success=N
+[139/320] rule   practice_03    seed=18  return=    68.50 steps=30   clean=100.0% success=Y
+[140/320] rule   practice_03    seed=19  return=    68.50 steps=30   clean=100.0% success=Y
+[141/320] rule   selfgen_01     seed=0   return=   147.75 steps=45   clean=100.0% success=Y
+[142/320] rule   selfgen_01     seed=1   return=   147.75 steps=45   clean=100.0% success=Y
+[143/320] rule   selfgen_01     seed=2   return=   147.75 steps=45   clean=100.0% success=Y
+[144/320] rule   selfgen_01     seed=3   return=   147.75 steps=45   clean=100.0% success=Y
+[145/320] rule   selfgen_01     seed=4   return=   147.75 steps=45   clean=100.0% success=Y
+[146/320] rule   selfgen_01     seed=5   return=   147.75 steps=45   clean=100.0% success=Y
+[147/320] rule   selfgen_01     seed=6   return=   147.75 steps=45   clean=100.0% success=Y
+[148/320] rule   selfgen_01     seed=7   return=   147.75 steps=45   clean=100.0% success=Y
+[149/320] rule   selfgen_01     seed=8   return=   147.75 steps=45   clean=100.0% success=Y
+[150/320] rule   selfgen_01     seed=9   return=   147.75 steps=45   clean=100.0% success=Y
+[151/320] rule   selfgen_01     seed=10  return=   147.75 steps=45   clean=100.0% success=Y
+[152/320] rule   selfgen_01     seed=11  return=   147.65 steps=47   clean=100.0% success=Y
+[153/320] rule   selfgen_01     seed=12  return=   147.75 steps=45   clean=100.0% success=Y
+[154/320] rule   selfgen_01     seed=13  return=   147.75 steps=45   clean=100.0% success=Y
+[155/320] rule   selfgen_01     seed=14  return=   147.75 steps=45   clean=100.0% success=Y
+[156/320] rule   selfgen_01     seed=15  return=   147.85 steps=43   clean=100.0% success=Y
+[157/320] rule   selfgen_01     seed=16  return=   147.75 steps=45   clean=100.0% success=Y
+[158/320] rule   selfgen_01     seed=17  return=   147.75 steps=45   clean=100.0% success=Y
+[159/320] rule   selfgen_01     seed=18  return=   147.75 steps=45   clean=100.0% success=Y
+[160/320] rule   selfgen_01     seed=19  return=   147.75 steps=45   clean=100.0% success=Y
+[161/320] dqn    practice_01    seed=0   return=    14.00 steps=320  clean= 50.0% success=N
+[162/320] dqn    practice_01    seed=1   return=    14.00 steps=320  clean= 50.0% success=N
+[163/320] dqn    practice_01    seed=2   return=    14.00 steps=320  clean= 50.0% success=N
+[164/320] dqn    practice_01    seed=3   return=    14.00 steps=320  clean= 50.0% success=N
+[165/320] dqn    practice_01    seed=4   return=    14.00 steps=320  clean= 50.0% success=N
+[166/320] dqn    practice_01    seed=5   return=    14.00 steps=320  clean= 50.0% success=N
+[167/320] dqn    practice_01    seed=6   return=    14.00 steps=320  clean= 50.0% success=N
+[168/320] dqn    practice_01    seed=7   return=    14.00 steps=320  clean= 50.0% success=N
+[169/320] dqn    practice_01    seed=8   return=    14.00 steps=320  clean= 50.0% success=N
+[170/320] dqn    practice_01    seed=9   return=    14.00 steps=320  clean= 50.0% success=N
+[171/320] dqn    practice_01    seed=10  return=    14.00 steps=320  clean= 50.0% success=N
+[172/320] dqn    practice_01    seed=11  return=    14.00 steps=320  clean= 50.0% success=N
+[173/320] dqn    practice_01    seed=12  return=    14.00 steps=320  clean= 50.0% success=N
+[174/320] dqn    practice_01    seed=13  return=    14.00 steps=320  clean= 50.0% success=N
+[175/320] dqn    practice_01    seed=14  return=    14.00 steps=320  clean= 50.0% success=N
+[176/320] dqn    practice_01    seed=15  return=    14.00 steps=320  clean= 50.0% success=N
+[177/320] dqn    practice_01    seed=16  return=    14.00 steps=320  clean= 50.0% success=N
+[178/320] dqn    practice_01    seed=17  return=    14.00 steps=320  clean= 50.0% success=N
+[179/320] dqn    practice_01    seed=18  return=    14.00 steps=320  clean= 50.0% success=N
+[180/320] dqn    practice_01    seed=19  return=    14.00 steps=320  clean= 50.0% success=N
+[181/320] dqn    practice_02    seed=0   return=     2.00 steps=120  clean= 60.0% success=N
+[182/320] dqn    practice_02    seed=1   return=     2.00 steps=120  clean= 60.0% success=N
+[183/320] dqn    practice_02    seed=2   return=     4.00 steps=120  clean= 60.0% success=N
+[184/320] dqn    practice_02    seed=3   return=    -6.00 steps=120  clean= 40.0% success=N
+[185/320] dqn    practice_02    seed=4   return=    -6.00 steps=120  clean= 40.0% success=N
+[186/320] dqn    practice_02    seed=5   return=    -6.00 steps=120  clean= 40.0% success=N
+[187/320] dqn    practice_02    seed=6   return=    -0.00 steps=120  clean= 60.0% success=N
+[188/320] dqn    practice_02    seed=7   return=    -6.00 steps=120  clean= 40.0% success=N
+[189/320] dqn    practice_02    seed=8   return=     2.00 steps=120  clean= 60.0% success=N
+[190/320] dqn    practice_02    seed=9   return=     4.00 steps=120  clean= 60.0% success=N
+[191/320] dqn    practice_02    seed=10  return=     2.00 steps=120  clean= 60.0% success=N
+[192/320] dqn    practice_02    seed=11  return=     4.00 steps=120  clean= 60.0% success=N
+[193/320] dqn    practice_02    seed=12  return=     2.00 steps=120  clean= 60.0% success=N
+[194/320] dqn    practice_02    seed=13  return=     4.00 steps=120  clean= 60.0% success=N
+[195/320] dqn    practice_02    seed=14  return=     2.00 steps=120  clean= 60.0% success=N
+[196/320] dqn    practice_02    seed=15  return=     4.00 steps=120  clean= 60.0% success=N
+[197/320] dqn    practice_02    seed=16  return=    -6.00 steps=120  clean= 40.0% success=N
+[198/320] dqn    practice_02    seed=17  return=     2.00 steps=120  clean= 60.0% success=N
+[199/320] dqn    practice_02    seed=18  return=     4.00 steps=120  clean= 60.0% success=N
+[200/320] dqn    practice_02    seed=19  return=     2.00 steps=120  clean= 60.0% success=N
+[201/320] dqn    practice_03    seed=0   return=    15.50 steps=90   clean= 80.0% success=N
+[202/320] dqn    practice_03    seed=1   return=    15.50 steps=90   clean= 80.0% success=N
+[203/320] dqn    practice_03    seed=2   return=    15.50 steps=90   clean= 80.0% success=N
+[204/320] dqn    practice_03    seed=3   return=    15.50 steps=90   clean= 80.0% success=N
+[205/320] dqn    practice_03    seed=4   return=    15.50 steps=90   clean= 80.0% success=N
+[206/320] dqn    practice_03    seed=5   return=    15.50 steps=90   clean= 80.0% success=N
+[207/320] dqn    practice_03    seed=6   return=    15.50 steps=90   clean= 80.0% success=N
+[208/320] dqn    practice_03    seed=7   return=    15.50 steps=90   clean= 80.0% success=N
+[209/320] dqn    practice_03    seed=8   return=    15.50 steps=90   clean= 80.0% success=N
+[210/320] dqn    practice_03    seed=9   return=    15.50 steps=90   clean= 80.0% success=N
+[211/320] dqn    practice_03    seed=10  return=     5.50 steps=90   clean= 60.0% success=N
+[212/320] dqn    practice_03    seed=11  return=    15.50 steps=90   clean= 80.0% success=N
+[213/320] dqn    practice_03    seed=12  return=    11.50 steps=90   clean= 80.0% success=N
+[214/320] dqn    practice_03    seed=13  return=    15.50 steps=90   clean= 80.0% success=N
+[215/320] dqn    practice_03    seed=14  return=    15.50 steps=90   clean= 80.0% success=N
+[216/320] dqn    practice_03    seed=15  return=    15.50 steps=90   clean= 80.0% success=N
+[217/320] dqn    practice_03    seed=16  return=    11.00 steps=90   clean= 80.0% success=N
+[218/320] dqn    practice_03    seed=17  return=    15.50 steps=90   clean= 80.0% success=N
+[219/320] dqn    practice_03    seed=18  return=    15.50 steps=90   clean= 80.0% success=N
+[220/320] dqn    practice_03    seed=19  return=    15.50 steps=90   clean= 80.0% success=N
+[221/320] dqn    selfgen_01     seed=0   return=    37.50 steps=200  clean= 53.8% success=N
+[222/320] dqn    selfgen_01     seed=1   return=    44.50 steps=100  clean= 53.8% success=N
+[223/320] dqn    selfgen_01     seed=2   return=    44.50 steps=100  clean= 53.8% success=N
+[224/320] dqn    selfgen_01     seed=3   return=    55.00 steps=100  clean= 61.5% success=N
+[225/320] dqn    selfgen_01     seed=4   return=    44.50 steps=100  clean= 53.8% success=N
+[226/320] dqn    selfgen_01     seed=5   return=    42.50 steps=100  clean= 53.8% success=N
+[227/320] dqn    selfgen_01     seed=6   return=    44.50 steps=100  clean= 53.8% success=N
+[228/320] dqn    selfgen_01     seed=7   return=    44.50 steps=100  clean= 53.8% success=N
+[229/320] dqn    selfgen_01     seed=8   return=    43.50 steps=100  clean= 53.8% success=N
+[230/320] dqn    selfgen_01     seed=9   return=    44.50 steps=100  clean= 53.8% success=N
+[231/320] dqn    selfgen_01     seed=10  return=    64.50 steps=100  clean= 69.2% success=N
+[232/320] dqn    selfgen_01     seed=11  return=    45.00 steps=100  clean= 53.8% success=N
+[233/320] dqn    selfgen_01     seed=12  return=    44.50 steps=100  clean= 53.8% success=N
+[234/320] dqn    selfgen_01     seed=13  return=    43.50 steps=100  clean= 53.8% success=N
+[235/320] dqn    selfgen_01     seed=14  return=    44.50 steps=100  clean= 53.8% success=N
+[236/320] dqn    selfgen_01     seed=15  return=    59.50 steps=400  clean= 61.5% success=N
+[237/320] dqn    selfgen_01     seed=16  return=    44.50 steps=100  clean= 53.8% success=N
+[238/320] dqn    selfgen_01     seed=17  return=    63.50 steps=100  clean= 69.2% success=N
+[239/320] dqn    selfgen_01     seed=18  return=    44.50 steps=100  clean= 53.8% success=N
+[240/320] dqn    selfgen_01     seed=19  return=    44.50 steps=100  clean= 53.8% success=N
+[241/320] ppo    practice_01    seed=0   return=    34.00 steps=320  clean= 83.3% success=N
+[242/320] ppo    practice_01    seed=1   return=    34.00 steps=320  clean= 83.3% success=N
+[243/320] ppo    practice_01    seed=2   return=    34.00 steps=320  clean= 83.3% success=N
+[244/320] ppo    practice_01    seed=3   return=    34.00 steps=320  clean= 83.3% success=N
+[245/320] ppo    practice_01    seed=4   return=    34.00 steps=320  clean= 83.3% success=N
+[246/320] ppo    practice_01    seed=5   return=    34.00 steps=320  clean= 83.3% success=N
+[247/320] ppo    practice_01    seed=6   return=    34.00 steps=320  clean= 83.3% success=N
+[248/320] ppo    practice_01    seed=7   return=    34.00 steps=320  clean= 83.3% success=N
+[249/320] ppo    practice_01    seed=8   return=    34.00 steps=320  clean= 83.3% success=N
+[250/320] ppo    practice_01    seed=9   return=    34.00 steps=320  clean= 83.3% success=N
+[251/320] ppo    practice_01    seed=10  return=    34.00 steps=320  clean= 83.3% success=N
+[252/320] ppo    practice_01    seed=11  return=    34.00 steps=320  clean= 83.3% success=N
+[253/320] ppo    practice_01    seed=12  return=    34.00 steps=320  clean= 83.3% success=N
+[254/320] ppo    practice_01    seed=13  return=    34.00 steps=320  clean= 83.3% success=N
+[255/320] ppo    practice_01    seed=14  return=    34.00 steps=320  clean= 83.3% success=N
+[256/320] ppo    practice_01    seed=15  return=    34.00 steps=320  clean= 83.3% success=N
+[257/320] ppo    practice_01    seed=16  return=    34.00 steps=320  clean= 83.3% success=N
+[258/320] ppo    practice_01    seed=17  return=    34.00 steps=320  clean= 83.3% success=N
+[259/320] ppo    practice_01    seed=18  return=    34.00 steps=320  clean= 83.3% success=N
+[260/320] ppo    practice_01    seed=19  return=    34.00 steps=320  clean= 83.3% success=N
+[261/320] ppo    practice_02    seed=0   return=   -26.00 steps=120  clean=  0.0% success=N
+[262/320] ppo    practice_02    seed=1   return=   -26.00 steps=120  clean=  0.0% success=N
+[263/320] ppo    practice_02    seed=2   return=     4.00 steps=120  clean= 60.0% success=N
+[264/320] ppo    practice_02    seed=3   return=   -26.50 steps=120  clean=  0.0% success=N
+[265/320] ppo    practice_02    seed=4   return=   -30.00 steps=120  clean=  0.0% success=N
+[266/320] ppo    practice_02    seed=5   return=   -18.00 steps=120  clean= 20.0% success=N
+[267/320] ppo    practice_02    seed=6   return=   -26.00 steps=120  clean=  0.0% success=N
+[268/320] ppo    practice_02    seed=7   return=   -30.00 steps=120  clean=  0.0% success=N
+[269/320] ppo    practice_02    seed=8   return=   -26.00 steps=120  clean=  0.0% success=N
+[270/320] ppo    practice_02    seed=9   return=   -16.00 steps=120  clean= 20.0% success=N
+[271/320] ppo    practice_02    seed=10  return=   -26.00 steps=120  clean=  0.0% success=N
+[272/320] ppo    practice_02    seed=11  return=   -26.00 steps=120  clean=  0.0% success=N
+[273/320] ppo    practice_02    seed=12  return=   -26.00 steps=120  clean=  0.0% success=N
+[274/320] ppo    practice_02    seed=13  return=   -26.00 steps=120  clean=  0.0% success=N
+[275/320] ppo    practice_02    seed=14  return=   -26.00 steps=120  clean=  0.0% success=N
+[276/320] ppo    practice_02    seed=15  return=   -28.00 steps=120  clean=  0.0% success=N
+[277/320] ppo    practice_02    seed=16  return=     4.00 steps=120  clean= 60.0% success=N
+[278/320] ppo    practice_02    seed=17  return=   -26.00 steps=120  clean=  0.0% success=N
+[279/320] ppo    practice_02    seed=18  return=   -26.00 steps=120  clean=  0.0% success=N
+[280/320] ppo    practice_02    seed=19  return=   -26.00 steps=120  clean=  0.0% success=N
+[281/320] ppo    practice_03    seed=0   return=   -24.50 steps=90   clean=  0.0% success=N
+[282/320] ppo    practice_03    seed=1   return=   -24.50 steps=90   clean=  0.0% success=N
+[283/320] ppo    practice_03    seed=2   return=   -25.00 steps=90   clean=  0.0% success=N
+[284/320] ppo    practice_03    seed=3   return=    65.65 steps=77   clean=100.0% success=Y
+[285/320] ppo    practice_03    seed=4   return=   -24.50 steps=90   clean=  0.0% success=N
+[286/320] ppo    practice_03    seed=5   return=   -25.00 steps=90   clean=  0.0% success=N
+[287/320] ppo    practice_03    seed=6   return=   -24.50 steps=90   clean=  0.0% success=N
+[288/320] ppo    practice_03    seed=7   return=   -26.00 steps=90   clean=  0.0% success=N
+[289/320] ppo    practice_03    seed=8   return=   -25.00 steps=90   clean=  0.0% success=N
+[290/320] ppo    practice_03    seed=9   return=   -25.00 steps=90   clean=  0.0% success=N
+[291/320] ppo    practice_03    seed=10  return=   -24.50 steps=90   clean=  0.0% success=N
+[292/320] ppo    practice_03    seed=11  return=   -25.00 steps=90   clean=  0.0% success=N
+[293/320] ppo    practice_03    seed=12  return=   -24.50 steps=90   clean=  0.0% success=N
+[294/320] ppo    practice_03    seed=13  return=   -24.50 steps=90   clean=  0.0% success=N
+[295/320] ppo    practice_03    seed=14  return=   -27.00 steps=90   clean=  0.0% success=N
+[296/320] ppo    practice_03    seed=15  return=   -24.50 steps=90   clean=  0.0% success=N
+[297/320] ppo    practice_03    seed=16  return=   -24.50 steps=90   clean=  0.0% success=N
+[298/320] ppo    practice_03    seed=17  return=   -24.50 steps=90   clean=  0.0% success=N
+[299/320] ppo    practice_03    seed=18  return=   -24.50 steps=90   clean=  0.0% success=N
+[300/320] ppo    practice_03    seed=19  return=   -24.50 steps=90   clean=  0.0% success=N
+[301/320] ppo    selfgen_01     seed=0   return=   142.35 steps=113  clean=100.0% success=Y
+[302/320] ppo    selfgen_01     seed=1   return=    95.00 steps=100  clean= 92.3% success=N
+[303/320] ppo    selfgen_01     seed=2   return=    84.50 steps=100  clean= 84.6% success=N
+[304/320] ppo    selfgen_01     seed=3   return=    73.00 steps=100  clean= 76.9% success=N
+[305/320] ppo    selfgen_01     seed=4   return=    55.00 steps=100  clean= 61.5% success=N
+[306/320] ppo    selfgen_01     seed=5   return=   145.40 steps=92   clean=100.0% success=Y
+[307/320] ppo    selfgen_01     seed=6   return=    54.00 steps=100  clean= 61.5% success=N
+[308/320] ppo    selfgen_01     seed=7   return=    95.00 steps=100  clean= 92.3% success=N
+[309/320] ppo    selfgen_01     seed=8   return=   143.80 steps=124  clean=100.0% success=Y
+[310/320] ppo    selfgen_01     seed=9   return=   145.40 steps=92   clean=100.0% success=Y
+[311/320] ppo    selfgen_01     seed=10  return=    65.00 steps=100  clean= 69.2% success=N
+[312/320] ppo    selfgen_01     seed=11  return=    65.00 steps=100  clean= 69.2% success=N
+[313/320] ppo    selfgen_01     seed=12  return=    65.00 steps=100  clean= 69.2% success=N
+[314/320] ppo    selfgen_01     seed=13  return=   147.00 steps=60   clean=100.0% success=Y
+[315/320] ppo    selfgen_01     seed=14  return=    95.00 steps=100  clean= 92.3% success=N
+[316/320] ppo    selfgen_01     seed=15  return=    84.75 steps=105  clean= 84.6% success=N
+[317/320] ppo    selfgen_01     seed=16  return=   143.35 steps=93   clean=100.0% success=Y
+[318/320] ppo    selfgen_01     seed=17  return=   145.90 steps=82   clean=100.0% success=Y
+[319/320] ppo    selfgen_01     seed=18  return=   144.30 steps=114  clean=100.0% success=Y
+[320/320] ppo    selfgen_01     seed=19  return=    65.00 steps=100  clean= 69.2% success=N
+[确定性] random / practice_01 / seed=0 -> 一致
+[录像] random -> C:\Users\我超耐磨d\Desktop\实验室课题\runs\eval\replays\random_practice_01_seed0.gif（107 帧，105 步）
+[录像] rule -> C:\Users\我超耐磨d\Desktop\实验室课题\runs\eval\replays\rule_practice_01_seed0.gif（35 帧，33 步）
+[录像] dqn -> C:\Users\我超耐磨d\Desktop\实验室课题\runs\eval\replays\dqn_practice_01_seed0.gif（322 帧，320 步）
+[录像] ppo -> C:\Users\我超耐磨d\Desktop\实验室课题\runs\eval\replays\ppo_practice_01_seed0.gif（322 帧，320 步）
+
+评测完成：320 回合（策略 4 x 地图 4 x 种子 20）
+  results.csv  -> C:\Users\我超耐磨d\Desktop\实验室课题\runs\eval\results.csv
+  summary.md   -> C:\Users\我超耐磨d\Desktop\实验室课题\runs\eval\summary.md
+  summary.json -> C:\Users\我超耐磨d\Desktop\实验室课题\runs\eval\summary.json
+  确定性校验：通过
+  回放：C:\Users\我超耐磨d\Desktop\实验室课题\runs\eval\replays\random_practice_01_seed0.gif
+  回放：C:\Users\我超耐磨d\Desktop\实验室课题\runs\eval\replays\rule_practice_01_seed0.gif
+  回放：C:\Users\我超耐磨d\Desktop\实验室课题\runs\eval\replays\dqn_practice_01_seed0.gif
+  回放：C:\Users\我超耐磨d\Desktop\实验室课题\runs\eval\replays\ppo_practice_01_seed0.gif

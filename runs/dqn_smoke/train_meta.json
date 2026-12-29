@@ -1,0 +1,62 @@
+{
+  "algo": "dqn",
+  "map": "data/maps/practice_01.json",
+  "timesteps": 20000,
+  "seed": 0,
+  "max_steps": 300,
+  "n_envs": 1,
+  "save_freq": 5000,
+  "device": "cpu",
+  "threads": 1,
+  "elapsed_seconds": 7.3,
+  "episodes_finished": 193,
+  "model_path": "runs\\dqn_smoke\\final_model.zip",
+  "best_model_path": "runs\\dqn_smoke\\best_model.zip",
+  "model_zip": "runs\\dqn_smoke\\model.zip",
+  "curve_csv": "runs\\dqn_smoke\\train_curve.csv",
+  "curve_png": "runs\\dqn_smoke\\train_curve.png",
+  "versions": {
+    "numpy": "2.5.4",
+    "torch": "2.14.1+cpu",
+    "gymnasium": "1.4.0",
+    "stable_baselines3": "2.9.0",
+    "matplotlib": "3.11.2"
+  },
+  "eval_episodes": [
+    {
+      "episode": 1,
+      "episode_return": 25.0,
+      "cleaned_ratio": 0.8333,
+      "collisions": 0,
+      "steps": 100,
+      "battery_left": 0.0,
+      "success": false,
+      "returned": false,
+      "terminated_reason": "battery_depleted"
+    },
+    {
+      "episode": 2,
+      "episode_return": 25.0,
+      "cleaned_ratio": 0.8333,
+      "collisions": 0,
+      "steps": 100,
+      "battery_left": 0.0,
+      "success": false,
+      "returned": false,
+      "terminated_reason": "battery_depleted"
+    },
+    {
+      "episode": 3,
+      "episode_return": 25.0,
+      "cleaned_ratio": 0.8333,
+      "collisions": 0,
+      "steps": 100,
+      "battery_left": 0.0,
+      "success": false,
+      "returned": false,
+      "terminated_reason": "battery_depleted"
+    }
+  ],
+  "eval_mean_return": 25.0,
+  "eval_mean_cleaned_ratio": 0.8333
+}

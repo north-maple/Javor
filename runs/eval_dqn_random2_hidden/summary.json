@@ -1,0 +1,792 @@
+{
+  "meta": {
+    "generated_at": "2026-11-04 13:22:19+0800",
+    "maps": [
+      "hidden_01",
+      "hidden_02",
+      "hidden_03",
+      "hidden_04",
+      "hidden_05"
+    ],
+    "policies": [
+      "dqn"
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "episodes": 25,
+    "skipped_policies": {},
+    "command": "evaluate.py --maps data/maps_hidden --policies dqn --seeds 0-4 --out runs\\eval_dqn_random2_hidden --model dqn=runs/dqn_random2/model.zip --quiet",
+    "repo_root": "C:\\Users\\我超耐磨d\\Desktop\\实验室课题",
+    "record": false
+  },
+  "field_order": [
+    "policy",
+    "map",
+    "seed",
+    "episode_return",
+    "cleaned_ratio",
+    "collisions",
+    "steps",
+    "success",
+    "returned",
+    "battery_left",
+    "terminated_reason"
+  ],
+  "episodes": [
+    {
+      "policy": "dqn",
+      "map": "hidden_01",
+      "seed": 0,
+      "episode_return": -1.497552082341258e-13,
+      "cleaned_ratio": 0.2857142857142857,
+      "collisions": 0,
+      "steps": 400,
+      "success": false,
+      "returned": false,
+      "battery_left": 99.0,
+      "terminated_reason": "max_steps"
+    },
+    {
+      "policy": "dqn",
+      "map": "hidden_01",
+      "seed": 1,
+      "episode_return": -1.497552082341258e-13,
+      "cleaned_ratio": 0.2857142857142857,
+      "collisions": 0,
+      "steps": 400,
+      "success": false,
+      "returned": false,
+      "battery_left": 99.0,
+      "terminated_reason": "max_steps"
+    },
+    {
+      "policy": "dqn",
+      "map": "hidden_01",
+      "seed": 2,
+      "episode_return": -1.497552082341258e-13,
+      "cleaned_ratio": 0.2857142857142857,
+      "collisions": 0,
+      "steps": 400,
+      "success": false,
+      "returned": false,
+      "battery_left": 99.0,
+      "terminated_reason": "max_steps"
+    },
+    {
+      "policy": "dqn",
+      "map": "hidden_01",
+      "seed": 3,
+      "episode_return": -1.497552082341258e-13,
+      "cleaned_ratio": 0.2857142857142857,
+      "collisions": 0,
+      "steps": 400,
+      "success": false,
+      "returned": false,
+      "battery_left": 99.0,
+      "terminated_reason": "max_steps"
+    },
+    {
+      "policy": "dqn",
+      "map": "hidden_01",
+      "seed": 4,
+      "episode_return": -1.497552082341258e-13,
+      "cleaned_ratio": 0.2857142857142857,
+      "collisions": 0,
+      "steps": 400,
+      "success": false,
+      "returned": false,
+      "battery_left": 99.0,
+      "terminated_reason": "max_steps"
+    },
+    {
+      "policy": "dqn",
+      "map": "hidden_02",
+      "seed": 0,
+      "episode_return": 129.99999999999633,
+      "cleaned_ratio": 0.75,
+      "collisions": 0,
+      "steps": 400,
+      "success": false,
+      "returned": false,
+      "battery_left": 20.0,
+      "terminated_reason": "max_steps"
+    },
+    {
+      "policy": "dqn",
+      "map": "hidden_02",
+      "seed": 1,
+      "episode_return": 129.99999999999636,
+      "cleaned_ratio": 0.75,
+      "collisions": 0,
+      "steps": 400,
+      "success": false,
+      "returned": false,
+      "battery_left": 20.0,
+      "terminated_reason": "max_steps"
+    },
+    {
+      "policy": "dqn",
+      "map": "hidden_02",
+      "seed": 2,
+      "episode_return": 129.9999999999964,
+      "cleaned_ratio": 0.75,
+      "collisions": 0,
+      "steps": 400,
+      "success": false,
+      "returned": false,
+      "battery_left": 20.0,
+      "terminated_reason": "max_steps"
+    },
+    {
+      "policy": "dqn",
+      "map": "hidden_02",
+      "seed": 3,
+      "episode_return": 129.99999999999636,
+      "cleaned_ratio": 0.75,
+      "collisions": 0,
+      "steps": 400,
+      "success": false,
+      "returned": false,
+      "battery_left": 20.0,
+      "terminated_reason": "max_steps"
+    },
+    {
+      "policy": "dqn",
+      "map": "hidden_02",
+      "seed": 4,
+      "episode_return": 129.99999999999636,
+      "cleaned_ratio": 0.75,
+      "collisions": 0,
+      "steps": 400,
+      "success": false,
+      "returned": false,
+      "battery_left": 20.0,
+      "terminated_reason": "max_steps"
+    },
+    {
+      "policy": "dqn",
+      "map": "hidden_03",
+      "seed": 0,
+      "episode_return": 75.00000000000011,
+      "cleaned_ratio": 0.2777777777777778,
+      "collisions": 0,
+      "steps": 100,
+      "success": false,
+      "returned": false,
+      "battery_left": 0.0,
+      "terminated_reason": "battery_depleted"
+    },
+    {
+      "policy": "dqn",
+      "map": "hidden_03",
+      "seed": 1,
+      "episode_return": 13.999999999999996,
+      "cleaned_ratio": 0.1111111111111111,
+      "collisions": 0,
+      "steps": 100,
+      "success": false,
+      "returned": false,
+      "battery_left": 0.0,
+      "terminated_reason": "battery_depleted"
+    },
+    {
+      "policy": "dqn",
+      "map": "hidden_03",
+      "seed": 2,
+      "episode_return": 94.00000000000009,
+      "cleaned_ratio": 0.3333333333333333,
+      "collisions": 0,
+      "steps": 100,
+      "success": false,
+      "returned": false,
+      "battery_left": 0.0,
+      "terminated_reason": "battery_depleted"
+    },
+    {
+      "policy": "dqn",
+      "map": "hidden_03",
+      "seed": 3,
+      "episode_return": 33.999999999999986,
+      "cleaned_ratio": 0.16666666666666666,
+      "collisions": 0,
+      "steps": 100,
+      "success": false,
+      "returned": false,
+      "battery_left": 0.0,
+      "terminated_reason": "battery_depleted"
+    },
+    {
+      "policy": "dqn",
+      "map": "hidden_03",
+      "seed": 4,
+      "episode_return": 44.000000000000014,
+      "cleaned_ratio": 0.19444444444444445,
+      "collisions": 0,
+      "steps": 100,
+      "success": false,
+      "returned": false,
+      "battery_left": 0.0,
+      "terminated_reason": "battery_depleted"
+    },
+    {
+      "policy": "dqn",
+      "map": "hidden_04",
+      "seed": 0,
+      "episode_return": 48.000000000001094,
+      "cleaned_ratio": 0.7272727272727273,
+      "collisions": 0,
+      "steps": 400,
+      "success": false,
+      "returned": false,
+      "battery_left": 20.0,
+      "terminated_reason": "max_steps"
+    },
+    {
+      "policy": "dqn",
+      "map": "hidden_04",
+      "seed": 1,
+      "episode_return": 48.000000000001094,
+      "cleaned_ratio": 0.7272727272727273,
+      "collisions": 0,
+      "steps": 400,
+      "success": false,
+      "returned": false,
+      "battery_left": 20.0,
+      "terminated_reason": "max_steps"
+    },
+    {
+      "policy": "dqn",
+      "map": "hidden_04",
+      "seed": 2,
+      "episode_return": 48.000000000001094,
+      "cleaned_ratio": 0.7272727272727273,
+      "collisions": 0,
+      "steps": 400,
+      "success": false,
+      "returned": false,
+      "battery_left": 20.0,
+      "terminated_reason": "max_steps"
+    },
+    {
+      "policy": "dqn",
+      "map": "hidden_04",
+      "seed": 3,
+      "episode_return": 48.000000000001094,
+      "cleaned_ratio": 0.7272727272727273,
+      "collisions": 0,
+      "steps": 400,
+      "success": false,
+      "returned": false,
+      "battery_left": 20.0,
+      "terminated_reason": "max_steps"
+    },
+    {
+      "policy": "dqn",
+      "map": "hidden_04",
+      "seed": 4,
+      "episode_return": 48.000000000001094,
+      "cleaned_ratio": 0.7272727272727273,
+      "collisions": 0,
+      "steps": 400,
+      "success": false,
+      "returned": false,
+      "battery_left": 20.0,
+      "terminated_reason": "max_steps"
+    },
+    {
+      "policy": "dqn",
+      "map": "hidden_05",
+      "seed": 0,
+      "episode_return": 112.99999999999984,
+      "cleaned_ratio": 0.9333333333333333,
+      "collisions": 1,
+      "steps": 100,
+      "success": false,
+      "returned": false,
+      "battery_left": 0.0,
+      "terminated_reason": "battery_depleted"
+    },
+    {
+      "policy": "dqn",
+      "map": "hidden_05",
+      "seed": 1,
+      "episode_return": 94.30000000000027,
+      "cleaned_ratio": 0.6,
+      "collisions": 0,
+      "steps": 114,
+      "success": false,
+      "returned": true,
+      "battery_left": 100.0,
+      "terminated_reason": "returned_to_charger"
+    },
+    {
+      "policy": "dqn",
+      "map": "hidden_05",
+      "seed": 2,
+      "episode_return": 70.00000000000108,
+      "cleaned_ratio": 0.6,
+      "collisions": 0,
+      "steps": 400,
+      "success": false,
+      "returned": false,
+      "battery_left": 100.0,
+      "terminated_reason": "max_steps"
+    },
+    {
+      "policy": "dqn",
+      "map": "hidden_05",
+      "seed": 3,
+      "episode_return": 70.00000000000108,
+      "cleaned_ratio": 0.6,
+      "collisions": 0,
+      "steps": 400,
+      "success": false,
+      "returned": false,
+      "battery_left": 100.0,
+      "terminated_reason": "max_steps"
+    },
+    {
+      "policy": "dqn",
+      "map": "hidden_05",
+      "seed": 4,
+      "episode_return": 70.00000000000108,
+      "cleaned_ratio": 0.6,
+      "collisions": 0,
+      "steps": 400,
+      "success": false,
+      "returned": false,
+      "battery_left": 100.0,
+      "terminated_reason": "max_steps"
+    }
+  ],
+  "summary": {
+    "by_policy": [
+      {
+        "policy": "dqn",
+        "count": 25,
+        "episode_return_mean": 62.73199999999961,
+        "episode_return_std": 46.434494362128724,
+        "cleaned_ratio_mean": 0.5292640692640692,
+        "cleaned_ratio_std": 0.24491450922936467,
+        "collisions_mean": 0.04,
+        "collisions_std": 0.2,
+        "steps_mean": 316.56,
+        "steps_std": 136.58638292304252,
+        "success_mean": 0.0,
+        "success_std": 0.0,
+        "returned_mean": 0.04,
+        "returned_std": 0.2,
+        "battery_left_mean": 43.8,
+        "battery_left_std": 43.32243452685148,
+        "metrics": {
+          "episode_return": {
+            "count": 25,
+            "mean": 62.73199999999961,
+            "std": 46.434494362128724,
+            "min": -1.497552082341258e-13,
+            "max": 129.9999999999964
+          },
+          "cleaned_ratio": {
+            "count": 25,
+            "mean": 0.5292640692640692,
+            "std": 0.24491450922936467,
+            "min": 0.1111111111111111,
+            "max": 0.9333333333333333
+          },
+          "collisions": {
+            "count": 25,
+            "mean": 0.04,
+            "std": 0.2,
+            "min": 0.0,
+            "max": 1.0
+          },
+          "steps": {
+            "count": 25,
+            "mean": 316.56,
+            "std": 136.58638292304252,
+            "min": 100.0,
+            "max": 400.0
+          },
+          "success": {
+            "count": 25,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "returned": {
+            "count": 25,
+            "mean": 0.04,
+            "std": 0.2,
+            "min": 0.0,
+            "max": 1.0
+          },
+          "battery_left": {
+            "count": 25,
+            "mean": 43.8,
+            "std": 43.32243452685148,
+            "min": 0.0,
+            "max": 100.0
+          }
+        }
+      }
+    ],
+    "by_policy_map": [
+      {
+        "policy": "dqn",
+        "map": "hidden_01",
+        "count": 5,
+        "episode_return_mean": -1.497552082341258e-13,
+        "episode_return_std": 0.0,
+        "cleaned_ratio_mean": 0.2857142857142857,
+        "cleaned_ratio_std": 0.0,
+        "collisions_mean": 0.0,
+        "collisions_std": 0.0,
+        "steps_mean": 400.0,
+        "steps_std": 0.0,
+        "success_mean": 0.0,
+        "success_std": 0.0,
+        "returned_mean": 0.0,
+        "returned_std": 0.0,
+        "battery_left_mean": 99.0,
+        "battery_left_std": 0.0,
+        "metrics": {
+          "episode_return": {
+            "count": 5,
+            "mean": -1.497552082341258e-13,
+            "std": 0.0,
+            "min": -1.497552082341258e-13,
+            "max": -1.497552082341258e-13
+          },
+          "cleaned_ratio": {
+            "count": 5,
+            "mean": 0.2857142857142857,
+            "std": 0.0,
+            "min": 0.2857142857142857,
+            "max": 0.2857142857142857
+          },
+          "collisions": {
+            "count": 5,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "steps": {
+            "count": 5,
+            "mean": 400.0,
+            "std": 0.0,
+            "min": 400.0,
+            "max": 400.0
+          },
+          "success": {
+            "count": 5,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "returned": {
+            "count": 5,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "battery_left": {
+            "count": 5,
+            "mean": 99.0,
+            "std": 0.0,
+            "min": 99.0,
+            "max": 99.0
+          }
+        }
+      },
+      {
+        "policy": "dqn",
+        "map": "hidden_02",
+        "count": 5,
+        "episode_return_mean": 129.99999999999636,
+        "episode_return_std": 2.0097183471152322e-14,
+        "cleaned_ratio_mean": 0.75,
+        "cleaned_ratio_std": 0.0,
+        "collisions_mean": 0.0,
+        "collisions_std": 0.0,
+        "steps_mean": 400.0,
+        "steps_std": 0.0,
+        "success_mean": 0.0,
+        "success_std": 0.0,
+        "returned_mean": 0.0,
+        "returned_std": 0.0,
+        "battery_left_mean": 20.0,
+        "battery_left_std": 0.0,
+        "metrics": {
+          "episode_return": {
+            "count": 5,
+            "mean": 129.99999999999636,
+            "std": 2.0097183471152322e-14,
+            "min": 129.99999999999633,
+            "max": 129.9999999999964
+          },
+          "cleaned_ratio": {
+            "count": 5,
+            "mean": 0.75,
+            "std": 0.0,
+            "min": 0.75,
+            "max": 0.75
+          },
+          "collisions": {
+            "count": 5,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "steps": {
+            "count": 5,
+            "mean": 400.0,
+            "std": 0.0,
+            "min": 400.0,
+            "max": 400.0
+          },
+          "success": {
+            "count": 5,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "returned": {
+            "count": 5,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "battery_left": {
+            "count": 5,
+            "mean": 20.0,
+            "std": 0.0,
+            "min": 20.0,
+            "max": 20.0
+          }
+        }
+      },
+      {
+        "policy": "dqn",
+        "map": "hidden_03",
+        "count": 5,
+        "episode_return_mean": 52.20000000000003,
+        "episode_return_std": 32.112302938282134,
+        "cleaned_ratio_mean": 0.21666666666666665,
+        "cleaned_ratio_std": 0.08871510790372951,
+        "collisions_mean": 0.0,
+        "collisions_std": 0.0,
+        "steps_mean": 100.0,
+        "steps_std": 0.0,
+        "success_mean": 0.0,
+        "success_std": 0.0,
+        "returned_mean": 0.0,
+        "returned_std": 0.0,
+        "battery_left_mean": 0.0,
+        "battery_left_std": 0.0,
+        "metrics": {
+          "episode_return": {
+            "count": 5,
+            "mean": 52.20000000000003,
+            "std": 32.112302938282134,
+            "min": 13.999999999999996,
+            "max": 94.00000000000009
+          },
+          "cleaned_ratio": {
+            "count": 5,
+            "mean": 0.21666666666666665,
+            "std": 0.08871510790372951,
+            "min": 0.1111111111111111,
+            "max": 0.3333333333333333
+          },
+          "collisions": {
+            "count": 5,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "steps": {
+            "count": 5,
+            "mean": 100.0,
+            "std": 0.0,
+            "min": 100.0,
+            "max": 100.0
+          },
+          "success": {
+            "count": 5,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "returned": {
+            "count": 5,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "battery_left": {
+            "count": 5,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      {
+        "policy": "dqn",
+        "map": "hidden_04",
+        "count": 5,
+        "episode_return_mean": 48.000000000001094,
+        "episode_return_std": 0.0,
+        "cleaned_ratio_mean": 0.7272727272727273,
+        "cleaned_ratio_std": 0.0,
+        "collisions_mean": 0.0,
+        "collisions_std": 0.0,
+        "steps_mean": 400.0,
+        "steps_std": 0.0,
+        "success_mean": 0.0,
+        "success_std": 0.0,
+        "returned_mean": 0.0,
+        "returned_std": 0.0,
+        "battery_left_mean": 20.0,
+        "battery_left_std": 0.0,
+        "metrics": {
+          "episode_return": {
+            "count": 5,
+            "mean": 48.000000000001094,
+            "std": 0.0,
+            "min": 48.000000000001094,
+            "max": 48.000000000001094
+          },
+          "cleaned_ratio": {
+            "count": 5,
+            "mean": 0.7272727272727273,
+            "std": 0.0,
+            "min": 0.7272727272727273,
+            "max": 0.7272727272727273
+          },
+          "collisions": {
+            "count": 5,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "steps": {
+            "count": 5,
+            "mean": 400.0,
+            "std": 0.0,
+            "min": 400.0,
+            "max": 400.0
+          },
+          "success": {
+            "count": 5,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "returned": {
+            "count": 5,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "battery_left": {
+            "count": 5,
+            "mean": 20.0,
+            "std": 0.0,
+            "min": 20.0,
+            "max": 20.0
+          }
+        }
+      },
+      {
+        "policy": "dqn",
+        "map": "hidden_05",
+        "count": 5,
+        "episode_return_mean": 83.46000000000068,
+        "episode_return_std": 19.580806929235,
+        "cleaned_ratio_mean": 0.6666666666666666,
+        "cleaned_ratio_std": 0.14907119849998599,
+        "collisions_mean": 0.2,
+        "collisions_std": 0.447213595499958,
+        "steps_mean": 282.8,
+        "steps_std": 160.5590234150669,
+        "success_mean": 0.0,
+        "success_std": 0.0,
+        "returned_mean": 0.2,
+        "returned_std": 0.447213595499958,
+        "battery_left_mean": 80.0,
+        "battery_left_std": 44.721359549995796,
+        "metrics": {
+          "episode_return": {
+            "count": 5,
+            "mean": 83.46000000000068,
+            "std": 19.580806929235,
+            "min": 70.00000000000108,
+            "max": 112.99999999999984
+          },
+          "cleaned_ratio": {
+            "count": 5,
+            "mean": 0.6666666666666666,
+            "std": 0.14907119849998599,
+            "min": 0.6,
+            "max": 0.9333333333333333
+          },
+          "collisions": {
+            "count": 5,
+            "mean": 0.2,
+            "std": 0.447213595499958,
+            "min": 0.0,
+            "max": 1.0
+          },
+          "steps": {
+            "count": 5,
+            "mean": 282.8,
+            "std": 160.5590234150669,
+            "min": 100.0,
+            "max": 400.0
+          },
+          "success": {
+            "count": 5,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "returned": {
+            "count": 5,
+            "mean": 0.2,
+            "std": 0.447213595499958,
+            "min": 0.0,
+            "max": 1.0
+          },
+          "battery_left": {
+            "count": 5,
+            "mean": 80.0,
+            "std": 44.721359549995796,
+            "min": 0.0,
+            "max": 100.0
+          }
+        }
+      }
+    ]
+  }
+}

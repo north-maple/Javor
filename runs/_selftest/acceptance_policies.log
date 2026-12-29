@@ -1,0 +1,21 @@
+### four policies same interface
+--- random
+[headless] map=practice_01 policy=random seed=0 steps=60 return=-29.50 cleaned=0.0% collisions=10 battery=40.0 dust_left=6 success=False
+{"map": "practice_01", "policy": "random", "seed": 0, "steps": 60, "episode_return": -29.5, "cleaned": 0, "total_dust": 6, "cleaned_ratio": 0.0, "collisions": 10, "battery_left": 40.0, "dust_left": 6, "need_return": false, "returned": false, "done": false, "success": false}
+  terminated=False truncated=False reason=''
+EXIT=0
+--- rule
+[headless] map=practice_01 policy=rule seed=0 steps=33 return=+78.35 cleaned=100.0% collisions=0 battery=72.0 dust_left=0 success=True
+{"map": "practice_01", "policy": "rule", "seed": 0, "steps": 33, "episode_return": 78.35, "cleaned": 6, "total_dust": 6, "cleaned_ratio": 1.0, "collisions": 0, "battery_left": 72.0, "dust_left": 0, "need_return": false, "returned": false, "done": true, "success": true}
+  terminated=True truncated=False reason='all_cleaned'
+EXIT=0
+--- dqn
+[headless] map=practice_01 policy=dqn seed=0 steps=60 return=+17.00 cleaned=33.3% collisions=0 battery=40.0 dust_left=4 success=False
+{"map": "practice_01", "policy": "dqn", "seed": 0, "steps": 60, "episode_return": 17.0, "cleaned": 2, "total_dust": 6, "cleaned_ratio": 0.3333, "collisions": 0, "battery_left": 40.0, "dust_left": 4, "need_return": false, "returned": false, "done": false, "success": false}
+  terminated=False truncated=False reason=''
+EXIT=0
+--- ppo
+[headless] map=practice_01 policy=ppo seed=0 steps=60 return=+37.00 cleaned=66.7% collisions=0 battery=55.0 dust_left=2 success=False
+{"map": "practice_01", "policy": "ppo", "seed": 0, "steps": 60, "episode_return": 37.0, "cleaned": 4, "total_dust": 6, "cleaned_ratio": 0.6667, "collisions": 0, "battery_left": 55.0, "dust_left": 2, "need_return": false, "returned": false, "done": false, "success": false}
+  terminated=False truncated=False reason=''
+EXIT=0

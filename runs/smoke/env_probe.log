@@ -1,0 +1,3 @@
+﻿obs (132,) info keys ['battery', 'battery_max', 'battery_ratio', 'charger', 'cleaned', 'cleaned_ratio', 'collisions', 'dust_left', 'dust_ratio', 'max_steps', 'need_return', 'obstacles', 'policy_name', 'returned', 'robot', 'steps', 'success', 'terminated_reason', 'total_dust']
+action_space Discrete(5) obs_space (132,)
+after steps: robot (2, 1) battery 95.0 reason 

@@ -1,0 +1,84 @@
+{
+  "algo": "dqn",
+  "map": "random",
+  "timesteps": 3000000,
+  "seed": 13,
+  "max_steps": 400,
+  "n_envs": 4,
+  "save_freq": 500000,
+  "device": "cpu",
+  "threads": 1,
+  "elapsed_seconds": 412.25,
+  "episodes_finished": 17106,
+  "model_path": "runs\\dqn_random3\\final_model.zip",
+  "best_model_path": "runs\\dqn_random3\\best_model.zip",
+  "model_zip": "runs\\dqn_random3\\model.zip",
+  "curve_csv": "runs\\dqn_random3\\train_curve.csv",
+  "curve_png": "runs\\dqn_random3\\train_curve.png",
+  "versions": {
+    "numpy": "2.5.4",
+    "torch": "2.14.1+cpu",
+    "gymnasium": "1.4.0",
+    "stable_baselines3": "2.9.0",
+    "matplotlib": "3.11.2"
+  },
+  "eval_episodes": [
+    {
+      "episode": 1,
+      "episode_return": -15.0,
+      "cleaned_ratio": 0.1667,
+      "collisions": 0,
+      "steps": 100,
+      "battery_left": 0.0,
+      "success": false,
+      "returned": false,
+      "terminated_reason": "battery_depleted"
+    },
+    {
+      "episode": 2,
+      "episode_return": 46.5,
+      "cleaned_ratio": 0.8889,
+      "collisions": 0,
+      "steps": 130,
+      "battery_left": 0.0,
+      "success": false,
+      "returned": false,
+      "terminated_reason": "battery_depleted"
+    },
+    {
+      "episode": 3,
+      "episode_return": -15.0,
+      "cleaned_ratio": 0.0714,
+      "collisions": 0,
+      "steps": 100,
+      "battery_left": 0.0,
+      "success": false,
+      "returned": false,
+      "terminated_reason": "battery_depleted"
+    },
+    {
+      "episode": 4,
+      "episode_return": 10.0,
+      "cleaned_ratio": 0.375,
+      "collisions": 0,
+      "steps": 400,
+      "battery_left": 85.0,
+      "success": false,
+      "returned": false,
+      "terminated_reason": "max_steps"
+    },
+    {
+      "episode": 5,
+      "episode_return": 104.4,
+      "cleaned_ratio": 1.0,
+      "collisions": 0,
+      "steps": 112,
+      "battery_left": 23.0,
+      "success": true,
+      "returned": false,
+      "terminated_reason": "all_cleaned"
+    }
+  ],
+  "eval_mean_return": 26.18,
+  "eval_mean_cleaned_ratio": 0.5004
+}

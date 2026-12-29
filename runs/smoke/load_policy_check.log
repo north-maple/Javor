@@ -1,0 +1,3 @@
+﻿[ok] make_policy('dqn', model_path=...) 跑完 1 回合: return=25.00 steps=100 cleaned=83.3% collisions=0 reason=battery_depleted
+[ok] SWEEPER_DQN_MODEL 环境变量解析: return=25.00 steps=100 cleaned=83.3%
+[done] RLPolicy 加载与回放验收通过

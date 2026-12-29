@@ -1,0 +1,5 @@
+### 2 play headless rule practice_03
+[headless] map=practice_03 policy=rule seed=0 steps=30 return=+68.50 cleaned=100.0% collisions=0 battery=60.0 dust_left=0 success=True
+{"map": "practice_03", "policy": "rule", "seed": 0, "steps": 30, "episode_return": 68.5, "cleaned": 5, "total_dust": 5, "cleaned_ratio": 1.0, "collisions": 0, "battery_left": 60.0, "dust_left": 0, "need_return": false, "returned": false, "done": true, "success": true}
+  terminated=True truncated=False reason='all_cleaned'
+EXIT=0

@@ -1,0 +1,6 @@
+### 4 editor selftest
+[editor] 已保存 runs\_selftest\editor_acceptance.json（16x12, dust=19, obstacles=2, battery=100, max_steps=320）
+[selftest] map=editor_acceptance size=16x12 dust=19 obstacles=2 steps=100 return=-56.00 cleaned=10.5% collisions=21 battery_left=0.0 success=False reason=battery_depleted
+{"ok": true, "path": "runs\\_selftest\\editor_acceptance.json", "map": "editor_acceptance", "width": 16, "height": 12, "dust": 19, "obstacles": 2, "battery": 100, "max_steps": 320, "steps": 100, "episode_return": -56.0, "cleaned": 2, "cleaned_ratio": 0.1053, "collisions": 21, "battery_left": 0.0, "need_return": true, "returned": false, "success": false, "terminated_reason": "battery_depleted"}
+[screenshot] runs\_selftest\editor_acceptance.png
+EXIT=0

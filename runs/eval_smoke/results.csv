@@ -1,0 +1,16 @@
+policy,map,seed,episode_return,cleaned_ratio,collisions,steps,success,returned,battery_left,terminated_reason
+dqn,practice_01,0,25.00000000000021,0.8333333333333334,0,100,0,0,0.0,battery_depleted
+dqn,practice_01,1,25.00000000000021,0.8333333333333334,0,100,0,0,0.0,battery_depleted
+dqn,practice_01,2,25.00000000000021,0.8333333333333334,0,100,0,0,0.0,battery_depleted
+dqn,practice_01,3,25.00000000000021,0.8333333333333334,0,100,0,0,0.0,battery_depleted
+dqn,practice_01,4,25.00000000000021,0.8333333333333334,0,100,0,0,0.0,battery_depleted
+dqn,practice_02,0,-262.0000000000005,0.0,118,120,0,0,0.0,battery_depleted
+dqn,practice_02,1,-262.0000000000005,0.0,118,120,0,0,0.0,battery_depleted
+dqn,practice_02,2,-220.0000000000005,0.2,102,120,0,0,0.0,battery_depleted
+dqn,practice_02,3,-121.99999999999972,0.0,48,120,0,0,0.0,battery_depleted
+dqn,practice_02,4,-228.00000000000037,0.0,101,120,0,0,0.0,battery_depleted
+dqn,practice_03,0,-140.4999999999999,0.6,73,90,0,0,0.0,battery_depleted
+dqn,practice_03,1,-20.500000000000004,0.4,8,90,0,0,0.0,battery_depleted
+dqn,practice_03,2,-116.4999999999998,0.4,56,90,0,0,0.0,battery_depleted
+dqn,practice_03,3,-154.50000000000017,0.4,75,90,0,0,0.0,battery_depleted
+dqn,practice_03,4,-200.50000000000017,0.0,88,90,0,0,0.0,battery_depleted

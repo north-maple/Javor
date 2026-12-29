@@ -1,0 +1,6 @@
+﻿[train] algo=dqn map=data/maps/practice_02.json timesteps=200 seed=5 max_steps=150 out=runs\smoke\dqn_cli
+[train] 完成 1 个训练回合，曲线已写入 train_curve.png
+
+[train] 完成：模型 runs\smoke\dqn_cli\final_model.zip
+[train] 曲线 runs\smoke\dqn_cli\train_curve.png / runs\smoke\dqn_cli\train_curve.csv
+[train] 用时 0.02s，结束回合数 1

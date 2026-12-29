@@ -1,0 +1,53 @@
+{
+  "name": "selfgen_01",
+  "width": 14,
+  "height": 10,
+  "legend": {
+    "#": "wall",
+    ".": "floor",
+    "D": "dust",
+    "C": "charger",
+    "R": "robot",
+    "O": "obstacle"
+  },
+  "cells": [
+    "##############",
+    "#......#..D..#",
+    "#..#...D..D.D#",
+    "#..RD.#....D.#",
+    "#...#...DD...#",
+    "#.#..C...D...#",
+    "#....#..D#D###",
+    "#...#........#",
+    "#.........DD.#",
+    "##############"
+  ],
+  "obstacles": [
+    {
+      "pos": [
+        1,
+        4
+      ],
+      "direction": [
+        0,
+        1
+      ],
+      "speed": 1,
+      "mode": "patrol"
+    },
+    {
+      "pos": [
+        1,
+        6
+      ],
+      "direction": [
+        -1,
+        0
+      ],
+      "speed": 2,
+      "mode": "random"
+    }
+  ],
+  "battery": 100,
+  "max_steps": 400
+}

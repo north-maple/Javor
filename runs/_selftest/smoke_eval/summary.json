@@ -1,0 +1,698 @@
+{
+  "meta": {
+    "generated_at": "2026-11-04 13:29:33+0800",
+    "maps": [
+      "practice_01"
+    ],
+    "policies": [
+      "random",
+      "rule",
+      "dqn",
+      "ppo"
+    ],
+    "seeds": [
+      0
+    ],
+    "episodes": 4,
+    "skipped_policies": {},
+    "command": "evaluate.py --maps data/maps/practice_01.json --policies random,rule,dqn,ppo --seeds 0 --out runs/_selftest/smoke_eval --record --check-determinism --model dqn=runs/dqn/final_model.zip,ppo=runs/ppo/final_model.zip",
+    "repo_root": "C:\\Users\\我超耐磨d\\Desktop\\实验室课题",
+    "record": true
+  },
+  "field_order": [
+    "policy",
+    "map",
+    "seed",
+    "episode_return",
+    "cleaned_ratio",
+    "collisions",
+    "steps",
+    "success",
+    "returned",
+    "battery_left",
+    "terminated_reason"
+  ],
+  "episodes": [
+    {
+      "policy": "random",
+      "map": "practice_01",
+      "seed": 0,
+      "episode_return": -60.749999999999915,
+      "cleaned_ratio": 0.16666666666666666,
+      "collisions": 18,
+      "steps": 105,
+      "success": false,
+      "returned": false,
+      "battery_left": 0.0,
+      "terminated_reason": "battery_depleted"
+    },
+    {
+      "policy": "rule",
+      "map": "practice_01",
+      "seed": 0,
+      "episode_return": 78.35000000000002,
+      "cleaned_ratio": 1.0,
+      "collisions": 0,
+      "steps": 33,
+      "success": true,
+      "returned": false,
+      "battery_left": 72.0,
+      "terminated_reason": "all_cleaned"
+    },
+    {
+      "policy": "dqn",
+      "map": "practice_01",
+      "seed": 0,
+      "episode_return": 13.999999999999773,
+      "cleaned_ratio": 0.5,
+      "collisions": 0,
+      "steps": 320,
+      "success": false,
+      "returned": false,
+      "battery_left": 30.0,
+      "terminated_reason": "max_steps"
+    },
+    {
+      "policy": "ppo",
+      "map": "practice_01",
+      "seed": 0,
+      "episode_return": 34.00000000000081,
+      "cleaned_ratio": 0.8333333333333334,
+      "collisions": 0,
+      "steps": 320,
+      "success": false,
+      "returned": false,
+      "battery_left": 99.0,
+      "terminated_reason": "max_steps"
+    }
+  ],
+  "summary": {
+    "by_policy": [
+      {
+        "policy": "dqn",
+        "count": 1,
+        "episode_return_mean": 13.999999999999773,
+        "episode_return_std": 0.0,
+        "cleaned_ratio_mean": 0.5,
+        "cleaned_ratio_std": 0.0,
+        "collisions_mean": 0.0,
+        "collisions_std": 0.0,
+        "steps_mean": 320.0,
+        "steps_std": 0.0,
+        "success_mean": 0.0,
+        "success_std": 0.0,
+        "returned_mean": 0.0,
+        "returned_std": 0.0,
+        "battery_left_mean": 30.0,
+        "battery_left_std": 0.0,
+        "metrics": {
+          "episode_return": {
+            "count": 1,
+            "mean": 13.999999999999773,
+            "std": 0.0,
+            "min": 13.999999999999773,
+            "max": 13.999999999999773
+          },
+          "cleaned_ratio": {
+            "count": 1,
+            "mean": 0.5,
+            "std": 0.0,
+            "min": 0.5,
+            "max": 0.5
+          },
+          "collisions": {
+            "count": 1,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "steps": {
+            "count": 1,
+            "mean": 320.0,
+            "std": 0.0,
+            "min": 320.0,
+            "max": 320.0
+          },
+          "success": {
+            "count": 1,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "returned": {
+            "count": 1,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "battery_left": {
+            "count": 1,
+            "mean": 30.0,
+            "std": 0.0,
+            "min": 30.0,
+            "max": 30.0
+          }
+        }
+      },
+      {
+        "policy": "ppo",
+        "count": 1,
+        "episode_return_mean": 34.00000000000081,
+        "episode_return_std": 0.0,
+        "cleaned_ratio_mean": 0.8333333333333334,
+        "cleaned_ratio_std": 0.0,
+        "collisions_mean": 0.0,
+        "collisions_std": 0.0,
+        "steps_mean": 320.0,
+        "steps_std": 0.0,
+        "success_mean": 0.0,
+        "success_std": 0.0,
+        "returned_mean": 0.0,
+        "returned_std": 0.0,
+        "battery_left_mean": 99.0,
+        "battery_left_std": 0.0,
+        "metrics": {
+          "episode_return": {
+            "count": 1,
+            "mean": 34.00000000000081,
+            "std": 0.0,
+            "min": 34.00000000000081,
+            "max": 34.00000000000081
+          },
+          "cleaned_ratio": {
+            "count": 1,
+            "mean": 0.8333333333333334,
+            "std": 0.0,
+            "min": 0.8333333333333334,
+            "max": 0.8333333333333334
+          },
+          "collisions": {
+            "count": 1,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "steps": {
+            "count": 1,
+            "mean": 320.0,
+            "std": 0.0,
+            "min": 320.0,
+            "max": 320.0
+          },
+          "success": {
+            "count": 1,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "returned": {
+            "count": 1,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "battery_left": {
+            "count": 1,
+            "mean": 99.0,
+            "std": 0.0,
+            "min": 99.0,
+            "max": 99.0
+          }
+        }
+      },
+      {
+        "policy": "random",
+        "count": 1,
+        "episode_return_mean": -60.749999999999915,
+        "episode_return_std": 0.0,
+        "cleaned_ratio_mean": 0.16666666666666666,
+        "cleaned_ratio_std": 0.0,
+        "collisions_mean": 18.0,
+        "collisions_std": 0.0,
+        "steps_mean": 105.0,
+        "steps_std": 0.0,
+        "success_mean": 0.0,
+        "success_std": 0.0,
+        "returned_mean": 0.0,
+        "returned_std": 0.0,
+        "battery_left_mean": 0.0,
+        "battery_left_std": 0.0,
+        "metrics": {
+          "episode_return": {
+            "count": 1,
+            "mean": -60.749999999999915,
+            "std": 0.0,
+            "min": -60.749999999999915,
+            "max": -60.749999999999915
+          },
+          "cleaned_ratio": {
+            "count": 1,
+            "mean": 0.16666666666666666,
+            "std": 0.0,
+            "min": 0.16666666666666666,
+            "max": 0.16666666666666666
+          },
+          "collisions": {
+            "count": 1,
+            "mean": 18.0,
+            "std": 0.0,
+            "min": 18.0,
+            "max": 18.0
+          },
+          "steps": {
+            "count": 1,
+            "mean": 105.0,
+            "std": 0.0,
+            "min": 105.0,
+            "max": 105.0
+          },
+          "success": {
+            "count": 1,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "returned": {
+            "count": 1,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "battery_left": {
+            "count": 1,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      {
+        "policy": "rule",
+        "count": 1,
+        "episode_return_mean": 78.35000000000002,
+        "episode_return_std": 0.0,
+        "cleaned_ratio_mean": 1.0,
+        "cleaned_ratio_std": 0.0,
+        "collisions_mean": 0.0,
+        "collisions_std": 0.0,
+        "steps_mean": 33.0,
+        "steps_std": 0.0,
+        "success_mean": 1.0,
+        "success_std": 0.0,
+        "returned_mean": 0.0,
+        "returned_std": 0.0,
+        "battery_left_mean": 72.0,
+        "battery_left_std": 0.0,
+        "metrics": {
+          "episode_return": {
+            "count": 1,
+            "mean": 78.35000000000002,
+            "std": 0.0,
+            "min": 78.35000000000002,
+            "max": 78.35000000000002
+          },
+          "cleaned_ratio": {
+            "count": 1,
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0
+          },
+          "collisions": {
+            "count": 1,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "steps": {
+            "count": 1,
+            "mean": 33.0,
+            "std": 0.0,
+            "min": 33.0,
+            "max": 33.0
+          },
+          "success": {
+            "count": 1,
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0
+          },
+          "returned": {
+            "count": 1,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "battery_left": {
+            "count": 1,
+            "mean": 72.0,
+            "std": 0.0,
+            "min": 72.0,
+            "max": 72.0
+          }
+        }
+      }
+    ],
+    "by_policy_map": [
+      {
+        "policy": "dqn",
+        "map": "practice_01",
+        "count": 1,
+        "episode_return_mean": 13.999999999999773,
+        "episode_return_std": 0.0,
+        "cleaned_ratio_mean": 0.5,
+        "cleaned_ratio_std": 0.0,
+        "collisions_mean": 0.0,
+        "collisions_std": 0.0,
+        "steps_mean": 320.0,
+        "steps_std": 0.0,
+        "success_mean": 0.0,
+        "success_std": 0.0,
+        "returned_mean": 0.0,
+        "returned_std": 0.0,
+        "battery_left_mean": 30.0,
+        "battery_left_std": 0.0,
+        "metrics": {
+          "episode_return": {
+            "count": 1,
+            "mean": 13.999999999999773,
+            "std": 0.0,
+            "min": 13.999999999999773,
+            "max": 13.999999999999773
+          },
+          "cleaned_ratio": {
+            "count": 1,
+            "mean": 0.5,
+            "std": 0.0,
+            "min": 0.5,
+            "max": 0.5
+          },
+          "collisions": {
+            "count": 1,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "steps": {
+            "count": 1,
+            "mean": 320.0,
+            "std": 0.0,
+            "min": 320.0,
+            "max": 320.0
+          },
+          "success": {
+            "count": 1,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "returned": {
+            "count": 1,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "battery_left": {
+            "count": 1,
+            "mean": 30.0,
+            "std": 0.0,
+            "min": 30.0,
+            "max": 30.0
+          }
+        }
+      },
+      {
+        "policy": "ppo",
+        "map": "practice_01",
+        "count": 1,
+        "episode_return_mean": 34.00000000000081,
+        "episode_return_std": 0.0,
+        "cleaned_ratio_mean": 0.8333333333333334,
+        "cleaned_ratio_std": 0.0,
+        "collisions_mean": 0.0,
+        "collisions_std": 0.0,
+        "steps_mean": 320.0,
+        "steps_std": 0.0,
+        "success_mean": 0.0,
+        "success_std": 0.0,
+        "returned_mean": 0.0,
+        "returned_std": 0.0,
+        "battery_left_mean": 99.0,
+        "battery_left_std": 0.0,
+        "metrics": {
+          "episode_return": {
+            "count": 1,
+            "mean": 34.00000000000081,
+            "std": 0.0,
+            "min": 34.00000000000081,
+            "max": 34.00000000000081
+          },
+          "cleaned_ratio": {
+            "count": 1,
+            "mean": 0.8333333333333334,
+            "std": 0.0,
+            "min": 0.8333333333333334,
+            "max": 0.8333333333333334
+          },
+          "collisions": {
+            "count": 1,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "steps": {
+            "count": 1,
+            "mean": 320.0,
+            "std": 0.0,
+            "min": 320.0,
+            "max": 320.0
+          },
+          "success": {
+            "count": 1,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "returned": {
+            "count": 1,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "battery_left": {
+            "count": 1,
+            "mean": 99.0,
+            "std": 0.0,
+            "min": 99.0,
+            "max": 99.0
+          }
+        }
+      },
+      {
+        "policy": "random",
+        "map": "practice_01",
+        "count": 1,
+        "episode_return_mean": -60.749999999999915,
+        "episode_return_std": 0.0,
+        "cleaned_ratio_mean": 0.16666666666666666,
+        "cleaned_ratio_std": 0.0,
+        "collisions_mean": 18.0,
+        "collisions_std": 0.0,
+        "steps_mean": 105.0,
+        "steps_std": 0.0,
+        "success_mean": 0.0,
+        "success_std": 0.0,
+        "returned_mean": 0.0,
+        "returned_std": 0.0,
+        "battery_left_mean": 0.0,
+        "battery_left_std": 0.0,
+        "metrics": {
+          "episode_return": {
+            "count": 1,
+            "mean": -60.749999999999915,
+            "std": 0.0,
+            "min": -60.749999999999915,
+            "max": -60.749999999999915
+          },
+          "cleaned_ratio": {
+            "count": 1,
+            "mean": 0.16666666666666666,
+            "std": 0.0,
+            "min": 0.16666666666666666,
+            "max": 0.16666666666666666
+          },
+          "collisions": {
+            "count": 1,
+            "mean": 18.0,
+            "std": 0.0,
+            "min": 18.0,
+            "max": 18.0
+          },
+          "steps": {
+            "count": 1,
+            "mean": 105.0,
+            "std": 0.0,
+            "min": 105.0,
+            "max": 105.0
+          },
+          "success": {
+            "count": 1,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "returned": {
+            "count": 1,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "battery_left": {
+            "count": 1,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      {
+        "policy": "rule",
+        "map": "practice_01",
+        "count": 1,
+        "episode_return_mean": 78.35000000000002,
+        "episode_return_std": 0.0,
+        "cleaned_ratio_mean": 1.0,
+        "cleaned_ratio_std": 0.0,
+        "collisions_mean": 0.0,
+        "collisions_std": 0.0,
+        "steps_mean": 33.0,
+        "steps_std": 0.0,
+        "success_mean": 1.0,
+        "success_std": 0.0,
+        "returned_mean": 0.0,
+        "returned_std": 0.0,
+        "battery_left_mean": 72.0,
+        "battery_left_std": 0.0,
+        "metrics": {
+          "episode_return": {
+            "count": 1,
+            "mean": 78.35000000000002,
+            "std": 0.0,
+            "min": 78.35000000000002,
+            "max": 78.35000000000002
+          },
+          "cleaned_ratio": {
+            "count": 1,
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0
+          },
+          "collisions": {
+            "count": 1,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "steps": {
+            "count": 1,
+            "mean": 33.0,
+            "std": 0.0,
+            "min": 33.0,
+            "max": 33.0
+          },
+          "success": {
+            "count": 1,
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0
+          },
+          "returned": {
+            "count": 1,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "battery_left": {
+            "count": 1,
+            "mean": 72.0,
+            "std": 0.0,
+            "min": 72.0,
+            "max": 72.0
+          }
+        }
+      }
+    ]
+  },
+  "determinism": {
+    "policy": "random",
+    "map": "practice_01",
+    "seed": 0,
+    "identical": true,
+    "matches_first_run": true,
+    "row": {
+      "policy": "random",
+      "map": "practice_01",
+      "seed": 0,
+      "episode_return": -60.749999999999915,
+      "cleaned_ratio": 0.16666666666666666,
+      "collisions": 18,
+      "steps": 105,
+      "success": false,
+      "returned": false,
+      "battery_left": 0.0,
+      "terminated_reason": "battery_depleted"
+    },
+    "row_a": {
+      "policy": "random",
+      "map": "practice_01",
+      "seed": 0,
+      "episode_return": -60.749999999999915,
+      "cleaned_ratio": 0.16666666666666666,
+      "collisions": 18,
+      "steps": 105,
+      "success": false,
+      "returned": false,
+      "battery_left": 0.0,
+      "terminated_reason": "battery_depleted"
+    },
+    "row_b": {
+      "policy": "random",
+      "map": "practice_01",
+      "seed": 0,
+      "episode_return": -60.749999999999915,
+      "cleaned_ratio": 0.16666666666666666,
+      "collisions": 18,
+      "steps": 105,
+      "success": false,
+      "returned": false,
+      "battery_left": 0.0,
+      "terminated_reason": "battery_depleted"
+    },
+    "checked_at": "2026-11-04 13:29:20+0800"
+  }
+}

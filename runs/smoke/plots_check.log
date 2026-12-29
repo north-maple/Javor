@@ -1,0 +1,10 @@
+﻿python.exe : Could not save font_manager cache [Errno 13] Permission denied: 'C:\\Users\\我超耐磨d\\.matplotlib\\fontlist-v
+3.11.0.json.matplotlib-lock'
+所在位置 行:1 字符: 227
++ ... ONUTF8="1"; & ".venv\Scripts\python.exe" "runs\smoke\_plots_check.py" ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Could not save ...atplotlib-lock':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[ok] plots: 4 rows -> synthetic_curve.csv synthetic_curve.png png bytes 59398
+[ok] plots: 空数据也写出 CSV/PNG True True

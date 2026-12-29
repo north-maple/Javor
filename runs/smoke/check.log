@@ -1,0 +1,7 @@
+﻿[ok] 无模型时 policies 可导入，random/rule 可构造: ('random', 'rule', 'dqn', 'ppo')
+[ok] 缺模型时 make_policy('dqn') 抛出 FileNotFoundError: 未找到 DQN 模型文件，无法创建 RLPolicy。
+[ok] random: 400 次动作全部合法，覆盖 [0, 1, 2, 3, 4]
+[ok] rule: 沿 BFS 穿越走廊清完 2 处灰尘，步数 10
+[ok] rule: 低电量返航， 5 步到达充电座并停在 CLEAN
+[ok] rule: 8 步内未穿过障碍所在格，轨迹终点 (3, 2)
+[done] 策略离线检查全部通过

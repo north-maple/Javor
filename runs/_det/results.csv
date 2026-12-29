@@ -1,0 +1,17 @@
+policy,map,seed,episode_return,cleaned_ratio,collisions,steps,success,returned,battery_left,terminated_reason
+random,practice_01,0,-60.749999999999915,0.16666666666666666,18,105,0,0,0.0,battery_depleted
+random,practice_01,1,-71.49999999999994,0.0,18,100,0,0,0.0,battery_depleted
+random,practice_02,0,-153.49999999999983,0.0,58,120,0,0,0.0,battery_depleted
+random,practice_02,1,-112.99999999999977,0.2,42,120,0,0,0.0,battery_depleted
+random,practice_03,0,-90.99999999999984,0.2,34,90,0,0,0.0,battery_depleted
+random,practice_03,1,-99.99999999999987,0.0,33,90,0,0,0.0,battery_depleted
+random,stress_01,0,-33.250000000000014,0.05555555555555555,13,55,0,0,0.0,battery_depleted
+random,stress_01,1,-23.75000000000002,0.08333333333333333,13,55,0,0,0.0,battery_depleted
+rule,practice_01,0,78.35000000000002,1.0,0,33,1,0,72.0,all_cleaned
+rule,practice_01,1,78.35000000000002,1.0,0,33,1,0,72.0,all_cleaned
+rule,practice_02,0,67.45,1.0,0,51,1,0,69.0,all_cleaned
+rule,practice_02,1,67.25000000000001,1.0,0,55,1,0,65.0,all_cleaned
+rule,practice_03,0,68.50000000000001,1.0,0,30,1,0,60.0,all_cleaned
+rule,practice_03,1,68.50000000000001,1.0,0,30,1,0,60.0,all_cleaned
+rule,stress_01,0,132.3000000000001,0.3611111111111111,0,54,0,1,55.0,returned_to_charger
+rule,stress_01,1,132.3000000000001,0.3611111111111111,0,54,0,1,55.0,returned_to_charger

@@ -1,0 +1,4 @@
+episode,episode_return,cleaned_ratio,collisions,steps,battery_left,success,returned,terminated_reason
+1,66.25,1.0,0,55,65.0,True,False,all_cleaned
+2,68.5,1.0,0,30,60.0,True,False,all_cleaned
+3,78.35,1.0,0,33,72.0,True,False,all_cleaned

@@ -1,0 +1,40 @@
+{
+  "name": "hidden_04_copy",
+  "width": 10,
+  "height": 9,
+  "legend": {
+    "#": "wall",
+    ".": "floor",
+    "D": "dust",
+    "C": "charger",
+    "R": "robot",
+    "O": "obstacle"
+  },
+  "cells": [
+    "##########",
+    "#....DR#.#",
+    "#...D..#D#",
+    "#DD......#",
+    "#D..#....#",
+    "#D..#...D#",
+    "#..C.D..D#",
+    "#D#.....##",
+    "##########"
+  ],
+  "obstacles": [
+    {
+      "pos": [
+        5,
+        5
+      ],
+      "direction": [
+        1,
+        0
+      ],
+      "speed": 1,
+      "mode": "patrol"
+    }
+  ],
+  "battery": 100,
+  "max_steps": 400
+}

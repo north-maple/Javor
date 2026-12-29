@@ -1,0 +1,5 @@
+﻿[ok] random ep1 return= -71.50 cleaned=  0.0% coll=18 steps=100 reason=battery_depleted
+[ok] random ep2 return= -62.75 cleaned=  0.0% coll=11 steps=115 reason=battery_depleted
+[ok] rule   ep1 return=  78.35 cleaned=100.0% coll=0 steps=33 reason=all_cleaned
+[ok] rule   ep2 return=  78.35 cleaned=100.0% coll=0 steps=33 reason=all_cleaned
+[done] random/rule 在真实环境各跑完 2 回合

@@ -1,0 +1,8 @@
+C:\Users\我超耐磨d\Desktop\实验室课题\tests\test_eval.py:8: SyntaxWarning: invalid escape sequence '\S'
+  .venv\Scripts\python.exe tests/test_eval.py -v
+................................[错误] 未知策略 'bogus'，可选：random, rule, dqn, ppo
+..................
+----------------------------------------------------------------------
+Ran 50 tests in 0.134s
+
+OK

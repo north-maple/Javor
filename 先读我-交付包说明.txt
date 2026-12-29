@@ -1,0 +1,34 @@
+扫地机器人强化学习仿真与测试平台 — 交付包
+================================================================
+
+解压后请保持整个文件夹完整，不要只拷个别文件。
+
+1) 首次运行（全新电脑）
+   - 无需安装 Python：本包自带精简的 64 位便携 Python 3.12.14（runtime\python312\，约 39 MB，仅 Windows x64）。
+   - 双击 setup_env.bat；或者直接双击 run.bat，它检测不到 .venv 时会自动调用 setup_env.bat。
+   - 脚本用包内便携 Python 创建 .venv，并用 _wheels/ 里的 27 个离线 wheel 安装依赖，约 1 分钟。
+   - 解压后请保留 runtime\ 和 _wheels\；若只保留源码，可安装 64 位 Python 3.12 后重试。
+
+2) 启动菜单
+   双击 run.bat，输入数字回车：
+   1 手动键盘模式  2 规则演示  3 DQN 演示  4 随机演示  5 地图编辑器
+   6 自动评测      7 训练新 DQN                       0 退出
+
+3) 自检（PowerShell，在解压后的文件夹内）
+   $env:SDL_VIDEODRIVER="dummy"
+   .venv\Scripts\python.exe -m unittest discover -s tests
+   预期：Ran 50 tests ... OK
+
+4) 包内要点
+   - 完整说明：README.md；验收记录：docs/test_record.md
+   - 主交付 DQN：runs/dqn/final_model.zip；对照 PPO：runs/ppo/final_model.zip
+   - 评测/泛化/演示：runs/eval*、runs/generalization、runs/demo、runs/viz 等
+   - 本包不含 .venv：虚拟环境绑定本机绝对路径，不能直接拷给别人；用 setup_env.bat 在本机重建即可。
+   - 自带 runtime\python312 为便携 Python，不写注册表、不改系统 Python。
+   - _wheels 只包含 requirements.txt 锁定的 27 个 Windows x86_64 / CPython 3.12 轮子。
+
+5) 其它平台 / 联网安装
+   其它 Python 版本或系统可在联网环境执行：
+   python -m venv .venv
+   .venv\Scripts\python.exe -m pip install -r requirements.txt
+   （requirements.txt 中的版本以原文为准；README 第 2 节有完整说明。）

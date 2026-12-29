@@ -1,0 +1,29 @@
+﻿usage: python -m sweeper_rl.rl.train [-h] [--algo {dqn,ppo}] [--map MAP]
+                                     [--timesteps TIMESTEPS] [--seed SEED]
+                                     [--out OUT] [--max-steps MAX_STEPS]
+                                     [--save-freq SAVE_FREQ] [--n-envs N_ENVS]
+                                     [--device DEVICE] [--threads THREADS]
+                                     [--eval-episodes EVAL_EPISODES]
+                                     [--no-eval] [--verbose VERBOSE]
+
+训练 DQN / PPO 扫地机器人策略（单线程 CPU）
+
+options:
+  -h, --help            show this help message and exit
+  --algo {dqn,ppo}      训练算法，默认 dqn
+  --map MAP             地图 JSON 路径
+  --timesteps TIMESTEPS
+                        总训练步数上限
+  --seed SEED           随机种子
+  --out OUT             输出目录（模型/曲线/日志），默认 runs/<algo>
+  --max-steps MAX_STEPS
+                        单个回合的最大步数
+  --save-freq SAVE_FREQ
+                        每隔多少训练步保存一次检查点
+  --n-envs N_ENVS       并行环境数（默认 1）
+  --device DEVICE       torch 设备，默认 cpu
+  --threads THREADS     torch 线程数，默认 1（限制 CPU）
+  --eval-episodes EVAL_EPISODES
+                        训练后自动评估的回合数，默认 3
+  --no-eval             训练后不跑评估回合
+  --verbose VERBOSE     SB3 日志级别

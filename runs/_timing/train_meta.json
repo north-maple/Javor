@@ -1,0 +1,25 @@
+{
+  "algo": "dqn",
+  "map": "random",
+  "timesteps": 6000,
+  "seed": 1,
+  "max_steps": 400,
+  "n_envs": 1,
+  "save_freq": 6000,
+  "device": "cpu",
+  "threads": 1,
+  "elapsed_seconds": 2.14,
+  "episodes_finished": 59,
+  "model_path": "runs\\_timing\\final_model.zip",
+  "best_model_path": "runs\\_timing\\best_model.zip",
+  "model_zip": "runs\\_timing\\model.zip",
+  "curve_csv": "runs\\_timing\\train_curve.csv",
+  "curve_png": "runs\\_timing\\train_curve.png",
+  "versions": {
+    "numpy": "2.5.4",
+    "torch": "2.14.1+cpu",
+    "gymnasium": "1.4.0",
+    "stable_baselines3": "2.9.0",
+    "matplotlib": "3.11.2"
+  }
+}

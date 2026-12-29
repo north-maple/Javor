@@ -1,0 +1,25 @@
+{
+  "algo": "dqn",
+  "map": "data/maps/practice_02.json",
+  "timesteps": 200,
+  "seed": 5,
+  "max_steps": 150,
+  "n_envs": 1,
+  "save_freq": 5000,
+  "device": "cpu",
+  "threads": 1,
+  "elapsed_seconds": 0.02,
+  "episodes_finished": 1,
+  "model_path": "runs\\smoke\\dqn_cli\\final_model.zip",
+  "best_model_path": "runs\\smoke\\dqn_cli\\best_model.zip",
+  "model_zip": "runs\\smoke\\dqn_cli\\model.zip",
+  "curve_csv": "runs\\smoke\\dqn_cli\\train_curve.csv",
+  "curve_png": "runs\\smoke\\dqn_cli\\train_curve.png",
+  "versions": {
+    "numpy": "2.5.4",
+    "torch": "2.14.1+cpu",
+    "gymnasium": "1.4.0",
+    "stable_baselines3": "2.9.0",
+    "matplotlib": "3.11.2"
+  }
+}
